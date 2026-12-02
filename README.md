@@ -101,25 +101,22 @@ npm run format
 
 ## Usage
 
-These data are openly available to everyone and can be used for any research or educational purpose. For working with the generated plots and data in your own research, we recommend referring to the [Research Data Platform](https://forschung.stadtgeschichtebasel.ch) for full metadata and production-ready files. If you use the code and data stored in this repository in your research, please cite as specified in [CITATION.cff](CITATION.cff). <!-- The following citation formats are also available through _Zenodo_: -->
+These data are openly available to everyone and can be used for any research or educational purpose. For working with the generated plots and data in your own research, we recommend referring to the [Research Data Platform](https://forschung.stadtgeschichtebasel.ch) for full metadata and production-ready files. If you use the code and data stored in this repository in your research, please cite as specified in [CITATION.cff](CITATION.cff). The following citation formats are also available through _Zenodo_:
 
-<!--
-- [BibTeX](https://zenodo.org/record/ZENODO_RECORD/export/hx)
-- [CSL](https://zenodo.org/record/ZENODO_RECORD/export/csl)
-- [DataCite](https://zenodo.org/record/ZENODO_RECORD/export/dcite4)
-- [Dublin Core](https://zenodo.org/record/ZENODO_RECORD/export/xd)
-- [DCAT](https://zenodo.org/record/ZENODO_RECORD/export/dcat)
-- [JSON](https://zenodo.org/record/ZENODO_RECORD/export/json)
-- [JSON-LD](https://zenodo.org/record/ZENODO_RECORD/export/schemaorg_jsonld)
-- [GeoJSON](https://zenodo.org/record/ZENODO_RECORD/export/geojson)
-- [MARCXML](https://zenodo.org/record/ZENODO_RECORD/export/xm)
+- [BibTeX](https://zenodo.org/record/24754083/export/hx)
+- [CSL](https://zenodo.org/record/24754083/export/csl)
+- [DataCite](https://zenodo.org/record/24754083/export/dcite4)
+- [Dublin Core](https://zenodo.org/record/24754083/export/xd)
+- [DCAT-AP](https://zenodo.org/record/24754083/export/dcat-ap)
+- [JSON](https://zenodo.org/record/24754083/export/json)
+- [JSON-LD](https://zenodo.org/record/24754083/export/json-ld)
+- [MARCXML](https://zenodo.org/record/24754083/export/xm)
 
 _Zenodo_ provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/) to access the data. For example, the following command will return the metadata for the most recent version of the data
 
 ```bash
-curl -i https://zenodo.org/api/records/ZENODO_RECORD
+curl -i https://zenodo.org/api/records/24754083
 ```
--->
 
 ## Support
 
