@@ -11,7 +11,7 @@ This repository contains code and data for creating plots used in the [Stadt.Ges
 
 ## Repository Structure
 
-The structure of this repository is based on our [Open Research Data Template](https://maehr.github.io/open-research-data-template/), follows the [Advanced Structure for Data Analysis](https://the-turing-way.netlify.app/project-design/project-repo/project-repo-advanced.html) from _The Turing Way_ and is organized as follows:
+The structure of this repository is based on our [Open Research Data Template](https://maehr.github.io/open-research-data-template/), follows the Advanced Structure for Data Analysis from [_The Turing Way_](https://book.the-turing-way.org/) and is organized as follows:
 
 - `build/`: scripts and notebooks used to build the data
 - `data/`: data files
