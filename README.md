@@ -112,7 +112,7 @@ These data are openly available to everyone and can be used for any research or 
 - [JSON-LD](https://zenodo.org/record/24754083/export/json-ld)
 - [MARCXML](https://zenodo.org/record/24754083/export/xm)
 
-_Zenodo_ provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/) to access the data. For example, the following command will return the metadata for the most recent version of the data
+Zenodo provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/) to access the data. For example, the following command will return the metadata for the most recent version of the data
 
 ```bash
 curl -i https://zenodo.org/api/records/24754083
