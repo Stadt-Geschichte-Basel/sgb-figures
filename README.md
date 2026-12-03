@@ -7,12 +7,12 @@ This repository contains code and data for creating plots used in the [Stadt.Ges
 [![GitHub stars](https://img.shields.io/github/stars/Stadt-Geschichte-Basel/sgb-figures.svg)](https://github.com/Stadt-Geschichte-Basel/sgb-figures/stargazers)
 [![Code license](https://img.shields.io/badge/Code-AGPL--3.0-orange)](LICENSE-AGPL.md)
 [![Plot license](https://img.shields.io/badge/Plots-CC_BY--SA_4.0-green)](LICENSE-CCBY.md)
-
-<!-- [![DOI](https://zenodo.org/badge/949870855.svg)](https://zenodo.org/badge/latestdoi/949870855) -->
+[![DOI](https://zenodo.org/badge/949870855.svg)](https://doi.org/10.5281/zenodo.24754082)
+[![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/sgb-figures/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures)
 
 ## Repository Structure
 
-The structure of this repository is based on our [Open Research Data Template](https://maehr.github.io/open-research-data-template/), follows the [Advanced Structure for Data Analysis](https://the-turing-way.netlify.app/project-design/project-repo/project-repo-advanced.html) from _The Turing Way_ and is organized as follows:
+The structure of this repository is based on our [Open Research Data Template](https://maehr.github.io/open-research-data-template/), follows the Advanced Structure for Data Analysis from [_The Turing Way_](https://book.the-turing-way.org/) and is organized as follows:
 
 - `build/`: scripts and notebooks used to build the data
 - `data/`: data files
@@ -102,25 +102,22 @@ npm run format
 
 ## Usage
 
-These data are openly available to everyone and can be used for any research or educational purpose. For working with the generated plots and data in your own research, we recommend referring to the [Research Data Platform](https://forschung.stadtgeschichtebasel.ch) for full metadata and production-ready files. If you use the code and data stored in this repository in your research, please cite as specified in [CITATION.cff](CITATION.cff). <!-- The following citation formats are also available through _Zenodo_: -->
+These data are openly available to everyone and can be used for any research or educational purpose. For working with the generated plots and data in your own research, we recommend referring to the [Research Data Platform](https://forschung.stadtgeschichtebasel.ch) for full metadata and production-ready files. If you use the code and data stored in this repository in your research, please cite as specified in [CITATION.cff](CITATION.cff). The following citation formats are also available through _Zenodo_:
 
-<!--
-- [BibTeX](https://zenodo.org/record/ZENODO_RECORD/export/hx)
-- [CSL](https://zenodo.org/record/ZENODO_RECORD/export/csl)
-- [DataCite](https://zenodo.org/record/ZENODO_RECORD/export/dcite4)
-- [Dublin Core](https://zenodo.org/record/ZENODO_RECORD/export/xd)
-- [DCAT](https://zenodo.org/record/ZENODO_RECORD/export/dcat)
-- [JSON](https://zenodo.org/record/ZENODO_RECORD/export/json)
-- [JSON-LD](https://zenodo.org/record/ZENODO_RECORD/export/schemaorg_jsonld)
-- [GeoJSON](https://zenodo.org/record/ZENODO_RECORD/export/geojson)
-- [MARCXML](https://zenodo.org/record/ZENODO_RECORD/export/xm)
+- [BibTeX](https://zenodo.org/record/24754083/export/hx)
+- [CSL](https://zenodo.org/record/24754083/export/csl)
+- [DataCite](https://zenodo.org/record/24754083/export/dcite4)
+- [Dublin Core](https://zenodo.org/record/24754083/export/xd)
+- [DCAT-AP](https://zenodo.org/record/24754083/export/dcat-ap)
+- [JSON](https://zenodo.org/record/24754083/export/json)
+- [JSON-LD](https://zenodo.org/record/24754083/export/json-ld)
+- [MARCXML](https://zenodo.org/record/24754083/export/xm)
 
-_Zenodo_ provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/) to access the data. For example, the following command will return the metadata for the most recent version of the data
+Zenodo provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/) to access the data. For example, the following command will return the metadata for the most recent version of the data
 
 ```bash
-curl -i https://zenodo.org/api/records/ZENODO_RECORD
+curl -i https://zenodo.org/api/records/24754083
 ```
--->
 
 ## Support
 

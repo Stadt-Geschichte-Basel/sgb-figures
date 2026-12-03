@@ -48,7 +48,7 @@ meta77089 <- annotate(
   ),
   date = "1920/2022",
   coverage = "20. Jahrhundert",
-  source = "https://statistik.bs.ch/apps/jahrbuch; https://statistik.bs.ch/files/webtabellen/t11-1-01.xlsx. Bearbeitung: Nico Görlich / Moritz Twente",
+  source = "Statistisches Jahrbuch des Kantons Basel-Stadt, Fahrzeugbestand seit 1950 (T11.1.01). Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
   relation = c("m77089_1", "m77089_2")
 )
