@@ -104,19 +104,21 @@ npm run format
 
 These data are openly available to everyone and can be used for any research or educational purpose. For working with the generated plots and data in your own research, we recommend referring to the [Research Data Platform](https://forschung.stadtgeschichtebasel.ch) for full metadata and production-ready files. If you use the code and data stored in this repository in your research, please cite as specified in [CITATION.cff](CITATION.cff). The following citation formats are also available through _Zenodo_:
 
-- [BibTeX](https://zenodo.org/record/24754083/export/hx)
-- [CSL](https://zenodo.org/record/24754083/export/csl)
-- [DataCite](https://zenodo.org/record/24754083/export/dcite4)
-- [Dublin Core](https://zenodo.org/record/24754083/export/xd)
-- [DCAT-AP](https://zenodo.org/record/24754083/export/dcat-ap)
-- [JSON](https://zenodo.org/record/24754083/export/json)
-- [JSON-LD](https://zenodo.org/record/24754083/export/json-ld)
-- [MARCXML](https://zenodo.org/record/24754083/export/xm)
+```bash
+# BibTeX
+curl -LH "Accept: application/x-bibtex" https://doi.org/10.5281/zenodo.24754082
+
+# CSL JSON
+curl -LH "Accept: application/vnd.citationstyles.csl+json" https://doi.org/10.5281/zenodo.24754082
+
+# DataCite XML
+curl -LH "Accept: application/vnd.datacite.datacite+xml" https://doi.org/10.5281/zenodo.24754082
+```
 
 Zenodo provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/) to access the data. For example, the following command will return the metadata for the most recent version of the data
 
 ```bash
-curl -i https://zenodo.org/api/records/24754083
+curl -iL https://zenodo.org/api/records/24754082
 ```
 
 ## Support
