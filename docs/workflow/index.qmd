@@ -5,7 +5,6 @@ lang: en
 format: sgb-theme-html
 author:
   - name: Moritz Twente
-    email: mtwente@protonmail.com
     orcid: 0009-0005-7187-9774
     affiliation: Universität Basel
 date-modified: last-modified

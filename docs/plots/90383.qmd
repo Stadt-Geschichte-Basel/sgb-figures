@@ -1,7 +1,7 @@
 ---
 title: "Erwerbstätige nach sozialen Klassen im St. Alban und Klybeck"
 subtitle: Plot and Data Preview
-date-modified: 2026-05-27
+date-modified: 2026-12-18
 volume: "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 (Stadt.Geschichte.Basel 6)."
 vol_short: "Stadt.Geschichte.Basel 6"
 plotid: "abb90383"
@@ -188,10 +188,10 @@ df <- data.frame(
     "[data/clean/Band6/90383/90383_3_Data.csv](../../data/clean/Band6/90383/90383_3_Data.csv)",
     "Jenny, Oskar Hugo: Die Bevölkerung des Kantons Basel-Stadt. Am 1. Dezember 1910, Basel 1924 (Mitteilungen des Statistischen Amtes des Kantons Basel-Stadt Nr. 28, Ed. 1924), S. 156f. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band6/90383/90383_3_Data.csv-metadata.json](../../data/clean/Band6/90383/90383_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Erwerbstätige nach sozialen Klassen im St. Alban und Klybeck. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb90383.html#m90383_3>, letzte Aktualisierung: 27.05.2026.",
+    "Stadt.Geschichte.Basel: Erwerbstätige nach sozialen Klassen im St. Alban und Klybeck. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb90383.html#m90383_3>, letzte Aktualisierung: 18.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-05-27 17:24:02"
+    "2026-12-18 16:36:20"
   ),
   stringsAsFactors = FALSE
 )

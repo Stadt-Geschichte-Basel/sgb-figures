@@ -1,7 +1,7 @@
 {
 	"name": "sgb-figures",
 	"description": "Code and data for creating plots used in Stadt.Geschichte.Basel",
-	"author": "Moritz Twente <[mtwente@protonmail.com]>",
+	"author": "Moritz Twente",
 	"url": "https://github.com/stadt-geschichte-basel/sgb-figures/issues",
 	"license": "AGPL-3.0",
 	"scripts": {
