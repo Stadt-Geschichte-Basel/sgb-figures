@@ -19,7 +19,8 @@ library(stringr) # For string manipulation, like extracting patterns
 # This function generates a Quarto (.qmd) file that serves as a detailed information
 # page for a given plot. The page includes metadata, a preview of the plot,
 # and interactive tables of the underlying datasets.
-write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix = NULL, has_legend = TRUE) {
+write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix = NULL,
+                            has_legend = TRUE, ark_parent_suffix) {
   # Ensure csv_suffix is a vector to handle single or multiple dataset files.
   # This allows the function to process one or more data sources for a single plot.
   if (length(csv_suffix) == 1) {
@@ -58,7 +59,7 @@ write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix =
 
     # Extract specific metadata fields and create formatted links where applicable.
     fig_id <- meta$`dc:isPartOf`$object_id[[1]]
-    fig_link <- glue("{fig_id} ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/{fig_id}.html))")
+    fig_link <- glue("{fig_id} (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/{ark_parent_suffix}) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/{fig_id}.html))")
 
     publisher <- meta$`dc:publisher`[[1]]
     publisher_link <- glue("[{publisher}](https://www.wikidata.org/wiki/Q122442230)")
