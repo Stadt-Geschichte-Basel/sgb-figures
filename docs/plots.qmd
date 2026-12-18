@@ -21,13 +21,22 @@ listing:
       title: "Figure Title"
       volume: "is Part of"
 other-links:
+  - text: DaSCH Project
+    icon: archive
+    href: 'https://app.dasch.swiss/project/OVf9fHCnT5qRzQc0ZRW_TQ/data'
   - text: Research Data Platform
     icon: archive
     href: 'https://forschung.stadtgeschichtebasel.ch/'
 code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/'
-    text: Source Code for Plots
+    text: Repository on GitHub
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: file-earmark-zip-fill
+  - href: 'https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
 ---
 
 ```{r setup}

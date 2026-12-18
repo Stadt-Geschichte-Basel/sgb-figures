@@ -17,7 +17,7 @@ library(ggpubr)
 
 export_plot <- function(plot, volume, plot_width_mm, plot_height_mm,
                         legend_width_mm = NULL, legend_height_mm = NULL,
-                        plot_suffix = NULL, legend_suffix = NULL) {
+                        plot_suffix = NULL, legend_suffix = NULL, ark_parent_suffix) {
   # Extract plot name and derive media_id
   plot_name <- deparse(substitute(plot))
   raw_media_id <- sub("plot(\\d{5}[a-zA-Z]*)$", "\\1", plot_name)
@@ -71,7 +71,7 @@ export_plot <- function(plot, volume, plot_width_mm, plot_height_mm,
 
   message(
     "Objekt ", base_id, ": Plot als PDF im Ordner ", here(media_folder), " gespeichert.\n",
-    "Die Daten sind auch auf der Forschungsdatenplattform von Stadt.Geschichte.Basel verfügbar:\n",
-    "https://forschung.stadtgeschichtebasel.ch/items/abb", folder_id, ".html"
+    "Die Daten sind auch auf der Forschungsdatenplattform von Stadt.Geschichte.Basel verfügbar ",
+    "und beim DaSCH langzeitarchiviert: <https://ark.dasch.swiss/ark:/72163/1/0856/", ark_parent_suffix, ">."
   )
 }

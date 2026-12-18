@@ -6,13 +6,13 @@ This repository contains code and data for creating plots used in the [Stadt.Ges
 [![GitHub forks](https://img.shields.io/github/forks/Stadt-Geschichte-Basel/sgb-figures.svg)](https://github.com/Stadt-Geschichte-Basel/sgb-figures/network)
 [![GitHub stars](https://img.shields.io/github/stars/Stadt-Geschichte-Basel/sgb-figures.svg)](https://github.com/Stadt-Geschichte-Basel/sgb-figures/stargazers)
 [![Code license](https://img.shields.io/badge/Code-AGPL--3.0-orange)](LICENSE-AGPL.md)
-[![Plot license](https://img.shields.io/badge/Plots-CC_BY--SA_4.0-green)](LICENSE-CCBY.md)
-
-<!-- [![DOI](https://zenodo.org/badge/949870855.svg)](https://zenodo.org/badge/latestdoi/949870855) -->
+[![Plot license](https://img.shields.io/badge/Plots-CC_BY_4.0-green)](LICENSE-CCBY.md)
+[![DOI](https://zenodo.org/badge/949870855.svg)](https://doi.org/10.5281/zenodo.24754082)
+[![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/sgb-figures/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures)
 
 ## Repository Structure
 
-The structure of this repository is based on our [Open Research Data Template](https://maehr.github.io/open-research-data-template/), follows the [Advanced Structure for Data Analysis](https://the-turing-way.netlify.app/project-design/project-repo/project-repo-advanced.html) from _The Turing Way_ and is organized as follows:
+The structure of this repository is based on our [Open Research Data Template](https://maehr.github.io/open-research-data-template/), follows the Advanced Structure for Data Analysis from [_The Turing Way_](https://book.the-turing-way.org/) and is organized as follows:
 
 - `build/`: scripts and notebooks used to build the data
 - `data/`: data files
@@ -26,7 +26,7 @@ This repository stores data and R code used by the [Team for Research Data Manag
 
 One task of the Stadt.Geschichte.Basel RDM team is to provide visualisations for data used by the individual authors to support their arguments. Using raw data provided by the researchers, the RDM team created maps, diagrams, and other types of visualisations for publication in the [print](https://www.merianverlag.ch/buecher/stadt.geschichte.basel.html) and [online (OA)](https://emono.unibas.ch/stadtgeschichtebasel) versions of Stadt.Geschichte.Basel.
 
-In support of open research with FAIR data, the RDM team developed a [research data platform](https://forschung.stadtgeschichtebasel.ch) to ensure open, long-term access to sources and research data regarding the history of Basel. The platform facilitates access to the data behind the publication, with metadata annotation following the [Manual for Creating Non-Discriminatory Metadata for Historical Sources and Research Data](https://maehr.github.io/diskriminierungsfreie-metadaten/) developed by Stadt.Geschichte.Basel.
+In support of open research with FAIR data, the RDM team developed a [research data platform](https://forschung.stadtgeschichtebasel.ch) to ensure open, long-term access to sources and research data regarding the history of Basel. The platform facilitates access to the data behind the publication, with metadata annotation following the [Manual for Creating Non-Discriminatory Metadata for Historical Sources and Research Data](https://maehr.github.io/diskriminierungsfreie-metadaten/) developed by Stadt.Geschichte.Basel. Long-term preservation is realised in cooperation with [DaSCH](https://dasch.swiss/)
 
 ### Plots
 
@@ -102,29 +102,28 @@ npm run format
 
 ## Usage
 
-These data are openly available to everyone and can be used for any research or educational purpose. For working with the generated plots and data in your own research, we recommend referring to the [Research Data Platform](https://forschung.stadtgeschichtebasel.ch) for full metadata and production-ready files. If you use the code and data stored in this repository in your research, please cite as specified in [CITATION.cff](CITATION.cff). <!-- The following citation formats are also available through _Zenodo_: -->
-
-<!--
-- [BibTeX](https://zenodo.org/record/ZENODO_RECORD/export/hx)
-- [CSL](https://zenodo.org/record/ZENODO_RECORD/export/csl)
-- [DataCite](https://zenodo.org/record/ZENODO_RECORD/export/dcite4)
-- [Dublin Core](https://zenodo.org/record/ZENODO_RECORD/export/xd)
-- [DCAT](https://zenodo.org/record/ZENODO_RECORD/export/dcat)
-- [JSON](https://zenodo.org/record/ZENODO_RECORD/export/json)
-- [JSON-LD](https://zenodo.org/record/ZENODO_RECORD/export/schemaorg_jsonld)
-- [GeoJSON](https://zenodo.org/record/ZENODO_RECORD/export/geojson)
-- [MARCXML](https://zenodo.org/record/ZENODO_RECORD/export/xm)
-
-_Zenodo_ provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/) to access the data. For example, the following command will return the metadata for the most recent version of the data
+These data are openly available to everyone and can be used for any research or educational purpose. For working with the generated plots and data in your own research, we recommend referring to the [DaSCH project](https://app.dasch.swiss/project/OVf9fHCnT5qRzQc0ZRW_TQ/data) for full metadata and production-ready files. If you use the code and data stored in this repository in your research, please cite as specified in [CITATION.cff](CITATION.cff). The following citation formats are also available through _Zenodo:_
 
 ```bash
-curl -i https://zenodo.org/api/records/ZENODO_RECORD
+# BibTeX
+curl -LH "Accept: application/x-bibtex" https://doi.org/10.5281/zenodo.24754082
+
+# CSL JSON
+curl -LH "Accept: application/vnd.citationstyles.csl+json" https://doi.org/10.5281/zenodo.24754082
+
+# DataCite XML
+curl -LH "Accept: application/vnd.datacite.datacite+xml" https://doi.org/10.5281/zenodo.24754082
 ```
--->
+
+Zenodo provides an [API (REST & OAI-PMH)](https://developers.zenodo.org/) to access the data. For example, the following command will return the metadata for the most recent version of the data
+
+```bash
+curl -iL https://zenodo.org/api/records/24754082
+```
 
 ## Support
 
-This project is maintained by [@Stadt-Geschichte-Basel](https://github.com/stadt-geschichte-basel). Please understand that we can't provide individual support via email. We also believe that help is much more valuable when it's shared publicly, so more people can benefit from it.
+This project is maintained by [@Stadt-Geschichte-Basel](https://github.com/stadt-geschichte-basel). The project ends on 31 December 2026. The repository receives no further support or updates after that date. Refer to [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 | Type                                  | Platforms                                                                               |
 | ------------------------------------- | --------------------------------------------------------------------------------------- |
@@ -141,7 +140,7 @@ No changes are currently planned.
 
 ## Contributing
 
-All contributions to this repository are welcome! If you find errors or problems with the data, or if you want to add new data or features, please open an issue or pull request. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
+The project ends on 31 December 2026. The repository receives no further support or updates after that date. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
 
 ## Versioning
 

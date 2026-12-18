@@ -5,7 +5,6 @@ lang: en
 format: sgb-theme-html
 author:
   - name: Moritz Twente
-    email: mtwente@protonmail.com
     orcid: 0009-0005-7187-9774
     affiliation: Universität Basel
 date-modified: last-modified
@@ -147,6 +146,8 @@ All plots are produced using [R](https://www.r-project.org/). In addition to [gg
 
 Code, data and documentation are checked into [version control](https://book.the-turing-way.org/reproducible-research/vcs/) and stored in a [GitHub](https://github.com) repository. Code formatting and linting is done via [prettier](https://prettier.io/) [@longPrettierOpinionatedCode2025] resp. [styler](https://styler.r-lib.org/) [@mullerStylerNonInvasivePretty2024] and [lintr](https://lintr.r-lib.org/) [@hesterLintrLinterCode2025] for R code. The R environment including all necessary packages can be restored with the `renv.lock` file[^1]. The documentation is rendered with [Quarto](https://quarto.org) [@allaireQuarto2022] and hosted on [GitHub Pages](https://pages.github.com).
 
+This repository -- including raw data, processed `csv` data, `csv` metadata, source code, and documentation -- is archived [on Zenodo](https://doi.org/10.5281/zenodo.24754082) as well as with the [Software Heritage Archive](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures). The processed `csv` datasets and the resulting figures (as `pdf` files) are additionally archived at [DaSCH](https://app.dasch.swiss/project/OVf9fHCnT5qRzQc0ZRW_TQ/data) alongside the other project research data.
+
 [^1]: Run `npm run setup` for a shortcut that will install R dependencies.
 
 ### Data Processing
@@ -283,6 +284,8 @@ classDiagram
             [relation] &lpar;internal links, further information&rpar;
             rights
             license
+            ark
+            ark_version
         }
 
     class metadata2 {
@@ -292,6 +295,9 @@ classDiagram
         temporal
         language &lpar;ISO 639-1 code&rpar;
         [isPartOf;isPartOf] &lpar;Data DOIs&rpar;
+        ark
+        ark_version
+        iiif_manifest
     }
     }
 

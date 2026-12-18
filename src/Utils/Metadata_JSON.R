@@ -4,7 +4,7 @@ library(lubridate)
 
 annotate <- function(data, media_id, csv_suffix, vol, title, column_description,
                      column_datatype, object_description, creator, contributor,
-                     date, coverage, source, relation, rights, lang = "de") {
+                     date, coverage, source, relation, rights, ark_media_suffix = NA, lang = "de") {
   # Derive folder ID ----
   folder_id <- sub("^(\\d{5}).*$", "\\1", media_id)
   suffix_part <- if (!is.null(csv_suffix)) paste0("_", csv_suffix) else ""
@@ -111,7 +111,7 @@ annotate <- function(data, media_id, csv_suffix, vol, title, column_description,
     `dc:license` = list(`@id` = license_url),
     `dc:modified` = list(`@value` = format(Sys.time(), "%Y-%m-%dT%H:%M:%S%z"), `@type` = "xs:dateTime"),
     `dc:bibliographicCitation` = paste0(
-      "Stadt.Geschichte.Basel: ", title, ". Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb", folder_id, ".html#m", folder_id, suffix_part, ">, letzte Aktualisierung: ", format(Sys.Date(), format = "%d.%m.%Y"), "."
+      "Stadt.Geschichte.Basel: ", title, ". Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/", ark_media_suffix, ">, letzte Aktualisierung: ", format(Sys.Date(), format = "%d.%m.%Y"), "."
     ),
     tableSchema = list(
       columns = columns,
