@@ -1,7 +1,7 @@
 ---
 title: "Bürgerrechtsaufnahmen, 1400–1798"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-18
+date-modified: 2026-12-19
 volume: "Burghartz, Susanna (Hg.): Aufbrüche, Krisen, Transformationen. 1510–1790. Basel 2024 (Stadt.Geschichte.Basel 4)."
 vol_short: "Stadt.Geschichte.Basel 4"
 plotid: "abb14158"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/14158'
     text: abb14158 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/rZ0wJOIaS9mBzObNF8bdBgr'
+    text: abb14158 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -149,7 +159,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb14158 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb14158.html))",
+    "abb14158 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/rZ0wJOIaS9mBzObNF8bdBgr) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb14158.html))",
     "Bürgerrechtsaufnahmen, 1400–1798",
     "Basels Einbürgerungspolitik wurde im Laufe der Frühen Neuzeit immer restriktiver. Im 18. Jahrhundert kam es kaum noch zu Neuaufnahmen ins Bürgerrecht (Angaben nach Gschwind 1977, S. 170).",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -161,10 +171,10 @@ df <- data.frame(
     "[data/clean/Band4/14158/14158_3_Data.csv](../../data/clean/Band4/14158/14158_3_Data.csv)",
     "Gschwind, Franz: Bevölkerungsentwicklung und Wirtschaftsstruktur der Landschaft Basel im 18. Jahrhundert. Ein historisch-demographischer Beitrag zur Sozial- und Wirtschaftsgeschichte mit besonderer Berücksichtigung der langfristigen Bevölkerungsentwicklung von Stadt (seit 1100) und Landschaft (seit 1500). Basel, Liestal 1977, S. 170. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band4/14158/14158_3_Data.csv-metadata.json](../../data/clean/Band4/14158/14158_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Bürgerrechtsaufnahmen, 1400–1798. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb14158.html#m14158_3>, letzte Aktualisierung: 18.12.2026.",
+    "Stadt.Geschichte.Basel: Bürgerrechtsaufnahmen, 1400–1798. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/5nuRYGJVRdy3x3IJIE8PSw=>, letzte Aktualisierung: 19.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-18 16:36:10"
+    "2026-12-19 17:51:55"
   ),
   stringsAsFactors = FALSE
 )
