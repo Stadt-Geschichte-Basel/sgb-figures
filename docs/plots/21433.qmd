@@ -1,7 +1,7 @@
 ---
 title: "Die Bevölkerung von Basel-Stadt, 1912–1966"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-18
+date-modified: 2026-12-19
 volume: "Arni, Caroline (Hg.): Stadt an der Grenze in einer Zeit der Gefährdung. 1912–1966. Basel 2024 (Stadt.Geschichte.Basel 7)."
 vol_short: "Stadt.Geschichte.Basel 7"
 plotid: "abb21433"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/21433'
     text: abb21433 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/QNFIPkR=S3K_ZG_csZiwCQ9'
+    text: abb21433 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -172,7 +182,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb21433 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb21433.html))",
+    "abb21433 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/QNFIPkR=S3K_ZG_csZiwCQ9) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb21433.html))",
     "Die Bevölkerung von Basel-Stadt, 1912–1966",
     "Obwohl die Einwohnerschaft mit ausländischer Staatsangehörigkeit in den 1960er-Jahren deutlich zunahm – 1966 lag ihr Anteil bei 15.3 Prozent – blieb sie selbst in absoluten Zahlen unter dem Wert von 1912.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -184,10 +194,10 @@ df <- data.frame(
     "[data/clean/Band7/21433/21433_3_Data.csv](../../data/clean/Band7/21433/21433_3_Data.csv)",
     "Statistisches Jahrbuch des Kantons Basel-Stadt 1970, S. 21. Daten für das Jahr 1912 aus dem Statistischen Jahrbuch des Kantons Basel Stadt 1921, S. 34. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band7/21433/21433_3_Data.csv-metadata.json](../../data/clean/Band7/21433/21433_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Die Bevölkerung von Basel-Stadt, 1912–1966. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb21433.html#m21433_3>, letzte Aktualisierung: 18.12.2026.",
+    "Stadt.Geschichte.Basel: Die Bevölkerung von Basel-Stadt, 1912–1966. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/9g8Te8nhQNKZDm22pjpQ=gF>, letzte Aktualisierung: 19.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-18 16:36:12"
+    "2026-12-19 18:56:27"
   ),
   stringsAsFactors = FALSE
 )
