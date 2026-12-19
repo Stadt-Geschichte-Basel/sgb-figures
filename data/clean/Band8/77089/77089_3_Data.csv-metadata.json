@@ -50,7 +50,7 @@
 	"dc:coverage": "20. Jahrhundert",
 	"dc:type": "Dataset",
 	"dc:format": "text/csv",
-	"dc:source": "Statistisches Jahrbuch des Kantons Basel-Stadt, Fahrzeugbestand seit 1950 (T11.1.01). Bearbeitung: Nico Görlich / Moritz Twente",
+	"dc:source": "Statistisches Jahrbuch des Kantons Basel-Stadt 1920--2022; Statistisches Amt des Kantons Basel-Stadt: Fahrzeugbestand seit 1950 (T11.1.01), https://statistik.bs.ch/files/webtabellen/t11-1-01.xlsx. Bearbeitung: Nico Görlich / Moritz Twente",
 	"dc:language": "de",
 	"dc:relation": ["m77089_1", "m77089_2"],
 	"dc:rights": "Public Domain Mark",
