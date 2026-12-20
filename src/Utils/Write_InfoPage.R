@@ -43,11 +43,6 @@ write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix =
 
     metadata_file <- glue("{dataset_file}-metadata.json")
 
-    ## --- Create Markdown Link for Path to Dataset ---
-    # Generate a relative path for the dataset to use in the .qmd file.
-    data_rel_path <- fs::path_rel(dataset_file, start = here("docs", "plots"))
-    data_link <- glue("[{fs::path_rel(dataset_file, start = here())}](", data_rel_path, ")")
-
     ## --- Create Markdown Link for Path to JSON ---
     # Generate a relative path for the metadata file.
     meta_rel_path <- fs::path_rel(metadata_file, start = here("docs", "plots"))
@@ -56,6 +51,14 @@ write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix =
     # --- Extract Metadata from File ----
     # Read the JSON file and extract the schema information.
     meta <- fromJSON(metadata_file)
+    
+    ## --- Create Markdown Link for Path to Dataset ---
+    
+    # Generate a relative path for the dataset to use in the .qmd file, incl. ARK.
+    data_rel_path <- fs::path_rel(dataset_file, start = here("docs", "plots"))
+    data_link <- glue("[{fs::path_rel(dataset_file, start = here())}](", data_rel_path, ")")
+    
+    ark_link <- glue("[{meta$ark}]({meta$ark})")
 
     # Extract specific metadata fields and create formatted links where applicable.
     fig_id <- meta$`dc:isPartOf`$object_id[[1]]
@@ -138,6 +141,7 @@ write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix =
       Coverage = meta$`dc:coverage`[[1]],
       "is Part of" = vol_text_link,
       Dataset = data_link,
+      "Persistent ID (Dataset)" = ark_link,
       "Source (Dataset)" = meta$`dc:source`[[1]],
       "Metadata (Dataset)" = meta_link,
       "Citation (Dataset)" = meta$`dc:bibliographicCitation`[[1]],
