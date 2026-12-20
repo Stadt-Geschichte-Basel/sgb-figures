@@ -243,14 +243,14 @@ classDiagram
     class metadata {
         id &lpar;01313_3_Data.csv-metadata&rpar;
         url &lpar;01313_3_Data.csv&rpar;
-        [columns] &lpar;title, datatype, description&rpar;
+        ark
         media_id &lpar;m01313_3&rpar;
-        [isPartOf]
         title
+        [isPartOf]
         description
         [creator] &lpar;incl. ORCID&rpar;
-        [contributor] &lpar;incl. ORCID&rpar;
         publisher
+        [contributor] &lpar;incl. ORCID&rpar;
         date &lpar;EDTF&rpar;
         coverage
         type
@@ -262,6 +262,7 @@ classDiagram
         license
         modified &lpar;ISO 8601&rpar;
         bibliographicCitation
+        [columns] &lpar;title, datatype, description&rpar;
     }
 
 %%| no label for namespaces, see https://github.com/mermaid-js/mermaid-live-editor/issues/1452
