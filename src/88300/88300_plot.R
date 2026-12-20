@@ -79,7 +79,7 @@ plot88300a <- ggplot(data88300a, aes(
     plot.title = element_text(
       size = 6.5,
       color = "black",
-      margin = unit(c(2.2, 0, 4, 0), "pt"),
+      margin = margin(2.2, 0, 4, 0, unit = "pt"),
       hjust = 0
     ),
     legend.position = "none"
