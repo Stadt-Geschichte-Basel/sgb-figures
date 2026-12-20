@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "82338_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/fcx8Ve61SOmRn1y6qMV5bAc",
 	"dc:identifier": "m82338_3",
 	"dc:title": "Arbeitslosenquote der Kantone Basel-Stadt, Genf und Zürich sowie der gesamten Schweiz, 1973–2002",
 	"dc:isPartOf": {
@@ -58,7 +59,7 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-20T17:37:18+0100",
+		"@value": "2026-12-20T19:46:36+0100",
 		"@type": "xs:dateTime"
 	},
 	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Arbeitslosenquote der Kantone Basel-Stadt, Genf und Zürich sowie der gesamten Schweiz, 1973–2002. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/fcx8Ve61SOmRn1y6qMV5bAc>, letzte Aktualisierung: 20.12.2026.",

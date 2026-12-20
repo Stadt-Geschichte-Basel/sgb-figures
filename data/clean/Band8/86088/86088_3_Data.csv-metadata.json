@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "86088_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/0s1FubvyRomE7qpXfQumYge",
 	"dc:identifier": "m86088_3",
 	"dc:title": "Religionszugehörigkeiten in Basel-Stadt, 1950–2020",
 	"dc:isPartOf": {
@@ -58,7 +59,7 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-20T17:40:25+0100",
+		"@value": "2026-12-20T19:46:36+0100",
 		"@type": "xs:dateTime"
 	},
 	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Religionszugehörigkeiten in Basel-Stadt, 1950–2020. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/0s1FubvyRomE7qpXfQumYge>, letzte Aktualisierung: 20.12.2026.",

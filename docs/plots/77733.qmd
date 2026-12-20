@@ -168,6 +168,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -186,12 +187,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 ([Stadt.Geschichte.Basel 8](https://doi.org/10.21255/sgb-08-796384)).",
     "[data/clean/Band8/77733/77733_3_Data.csv](../../data/clean/Band8/77733/77733_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/I12QcU2cT9CbcnWeEL5FNwj](https://ark.dasch.swiss/ark:/72163/1/0856/I12QcU2cT9CbcnWeEL5FNwj)",
     "Statistisches Jahrbuch des Kantons Basel-Stadt, diverse Jahrgänge. Moll, Christa; Sandtner, Martin; Saner, Dorothea: Zahlenmeer – mehr als Zahlen. Basel-Stadt – 100 Jahre statistisch begleitet, Basel 2002, Anhang 2.1. https://statistik.bl.ch/web_portal/1_9. https://statistik.bl.ch/web_portal/1_1_3?sheet=6&Jahr=34. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band8/77733/77733_3_Data.csv-metadata.json](../../data/clean/Band8/77733/77733_3_Data.csv-metadata.json)",
     "Stadt.Geschichte.Basel: Bevölkerungsentwicklung in den Kantonen Basel-Stadt und Basel-Landschaft, 1940–2020. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/I12QcU2cT9CbcnWeEL5FNwj>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-20 17:16:27"
+    "2026-12-20 19:46:34"
   ),
   stringsAsFactors = FALSE
 )

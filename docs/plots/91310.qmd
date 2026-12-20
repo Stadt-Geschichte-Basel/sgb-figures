@@ -188,6 +188,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -206,12 +207,13 @@ df <- data.frame(
     "19. Jahrhundert",
     "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 ([Stadt.Geschichte.Basel 6](https://doi.org/10.21255/sgb-06-810743)).",
     "[data/clean/Band6/91310/91310_3_Data.csv](../../data/clean/Band6/91310/91310_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/XaV2Lr0TQPmDT0uLMOdhjA=](https://ark.dasch.swiss/ark:/72163/1/0856/XaV2Lr0TQPmDT0uLMOdhjA=)",
     "Liste der Mitglieder des basel-städtischen Regierungsrates seit 1875. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band6/91310/91310_3_Data.csv-metadata.json](../../data/clean/Band6/91310/91310_3_Data.csv-metadata.json)",
     "Stadt.Geschichte.Basel: Anzahl der Sitze im Regierungsrat des Kantons Basel-Stadt, 1875–1914. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/XaV2Lr0TQPmDT0uLMOdhjA=>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-20 18:03:00"
+    "2026-12-20 19:46:38"
   ),
   stringsAsFactors = FALSE
 )

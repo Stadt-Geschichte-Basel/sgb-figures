@@ -202,6 +202,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -220,12 +221,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 ([Stadt.Geschichte.Basel 8](https://doi.org/10.21255/sgb-08-796384)).",
     "[data/clean/Band8/80238/80238_9_Data.csv](../../data/clean/Band8/80238/80238_9_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/_zUz00phShyTQKhp=vqkdg0](https://ark.dasch.swiss/ark:/72163/1/0856/_zUz00phShyTQKhp=vqkdg0)",
     "Kanton Basel-Stadt: nationale und kantonale Wahlen seit 1919, Bundesamt für Statistik, je-d-17.02.01_12BS, online: https://www.bfs.admin.ch/bfs/de/home/statistiken/kataloge-datenbanken/tabellen.assetdetail.14836245.html. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band8/80238/80238_9_Data.csv-metadata.json](../../data/clean/Band8/80238/80238_9_Data.csv-metadata.json)",
     "Stadt.Geschichte.Basel: Vertretung Basel-Stadt im Nationalrat, 1963–2023. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/_zUz00phShyTQKhp=vqkdg0>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-20 17:26:21"
+    "2026-12-20 19:46:35"
   ),
   stringsAsFactors = FALSE
 )

@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "20418_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/ytMOboGJT_=5WT811h1y3wl",
 	"dc:identifier": "m20418_3",
 	"dc:title": "Exportabgaben und Konsumsteuern, 1690–1798",
 	"dc:isPartOf": {
@@ -61,10 +62,10 @@
 		"@id": "https://creativecommons.org/licenses/by-sa/4.0/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-19T18:38:05+0100",
+		"@value": "2026-12-20T19:46:30+0100",
 		"@type": "xs:dateTime"
 	},
-	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Exportabgaben und Konsumsteuern, 1690–1798. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/ytMOboGJT_=5WT811h1y3wl>, letzte Aktualisierung: 19.12.2026.",
+	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Exportabgaben und Konsumsteuern, 1690–1798. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/ytMOboGJT_=5WT811h1y3wl>, letzte Aktualisierung: 20.12.2026.",
 	"tableSchema": {
 		"columns": [
 			{

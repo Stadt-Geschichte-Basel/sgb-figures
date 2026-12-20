@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "26896_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/zLjQXfnaRXSiDD9Y=acDng=",
 	"dc:identifier": "m26896_3",
 	"dc:title": "Ausgestellte Arbeitsbewilligungen an Grenzgängerinnen und Grenzgänger im Kanton Basel-Stadt, 1927–1962",
 	"dc:isPartOf": {
@@ -50,7 +51,7 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-20T16:42:15+0100",
+		"@value": "2026-12-20T19:46:32+0100",
 		"@type": "xs:dateTime"
 	},
 	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Ausgestellte Arbeitsbewilligungen an Grenzgängerinnen und Grenzgänger im Kanton Basel-Stadt, 1927–1962. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/zLjQXfnaRXSiDD9Y=acDng=>, letzte Aktualisierung: 20.12.2026.",

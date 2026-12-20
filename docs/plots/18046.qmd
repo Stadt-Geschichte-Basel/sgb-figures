@@ -1,7 +1,7 @@
 ---
 title: "Getreidevorräte in der Stadt Basel, 1613–1653"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-19
+date-modified: 2026-12-20
 volume: "Burghartz, Susanna (Hg.): Aufbrüche, Krisen, Transformationen. 1510–1790. Basel 2024 (Stadt.Geschichte.Basel 4)."
 vol_short: "Stadt.Geschichte.Basel 4"
 plotid: "abb18046"
@@ -175,6 +175,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -193,12 +194,13 @@ df <- data.frame(
     "Frühe Neuzeit",
     "Burghartz, Susanna (Hg.): Aufbrüche, Krisen, Transformationen. 1510–1790. Basel 2024 ([Stadt.Geschichte.Basel 4](https://doi.org/10.21255/sgb-04-283636)).",
     "[data/clean/Band4/18046/18046_3_Data.csv](../../data/clean/Band4/18046/18046_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/9PwtMs3JSACppK0wYGvbzwp](https://ark.dasch.swiss/ark:/72163/1/0856/9PwtMs3JSACppK0wYGvbzwp)",
     "Stritmatter, Robert: Die Stadt Basel während des Dreissigjährigen Krieges. Politik, Wirtschaft, Finanzen, Basel; Frankfurt a. M.; Las Vegas 1977, S. 115. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band4/18046/18046_3_Data.csv-metadata.json](../../data/clean/Band4/18046/18046_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Getreidevorräte in der Stadt Basel, 1613–1653. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/9PwtMs3JSACppK0wYGvbzwp>, letzte Aktualisierung: 19.12.2026.",
+    "Stadt.Geschichte.Basel: Getreidevorräte in der Stadt Basel, 1613–1653. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/9PwtMs3JSACppK0wYGvbzwp>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-19 17:52:41"
+    "2026-12-20 19:46:30"
   ),
   stringsAsFactors = FALSE
 )

@@ -175,6 +175,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -193,12 +194,13 @@ df <- data.frame(
     "19. Jahrhundert",
     "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 ([Stadt.Geschichte.Basel 6](https://doi.org/10.21255/sgb-06-810743)).",
     "[data/clean/Band6/91407/91407_3_Data.csv](../../data/clean/Band6/91407/91407_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/vVsuDg1mTrKeDgZkZ86QTAy](https://ark.dasch.swiss/ark:/72163/1/0856/vVsuDg1mTrKeDgZkZ86QTAy)",
     "Für die Jahre 1875 bis 1902: Lüthi, Walter: Der Basler Freisinn von den Anfängen bis 1914, Basel 1983, S. 175. Daten ab 1905: Statistisches Amt Basel-Stadt. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band6/91407/91407_3_Data.csv-metadata.json](../../data/clean/Band6/91407/91407_3_Data.csv-metadata.json)",
     "Stadt.Geschichte.Basel: Mandate der Parteien bei Grossratswahlen, 1875–1914. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/vVsuDg1mTrKeDgZkZ86QTAy>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-20 18:04:53"
+    "2026-12-20 19:46:38"
   ),
   stringsAsFactors = FALSE
 )

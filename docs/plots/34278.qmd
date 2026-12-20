@@ -208,6 +208,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -226,12 +227,13 @@ df <- data.frame(
     "Mittelalter",
     "Sieber-Lehmann, Claudius; Schwarz, Peter-Andrew (Hg.): Eine Bischofsstadt zwischen Oberrhein und Jura. 800–1273. Basel 2024 ([Stadt.Geschichte.Basel 2](https://doi.org/10.21255/sgb-02-404936)).",
     "[data/clean/Band2/34278/34278_3_Data.csv](../../data/clean/Band2/34278/34278_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/fQNi5O_OQC2sRuFDA4bYVg8](https://ark.dasch.swiss/ark:/72163/1/0856/fQNi5O_OQC2sRuFDA4bYVg8)",
     "Abel, Wilhelm: Geschichte der deutschen Landwirtschaft vom frühen Mittelalter bis zum 19. Jahrhundert (Deutsche Agrargeschichte), Stuttgart 1978, S. 40. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band2/34278/34278_3_Data.csv-metadata.json](../../data/clean/Band2/34278/34278_3_Data.csv-metadata.json)",
     "Stadt.Geschichte.Basel: Schema der Dreifelderwirtschaft. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/fQNi5O_OQC2sRuFDA4bYVg8>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-20 16:44:24"
+    "2026-12-20 19:46:32"
   ),
   stringsAsFactors = FALSE
 )

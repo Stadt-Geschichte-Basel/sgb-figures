@@ -147,6 +147,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -165,12 +166,13 @@ df <- data.frame(
     "21. Jahrhundert",
     "Baur, Esther; Gafner, Lina (Hg.): Stadträume. Offen und begrenzt, gestaltet und umkämpft. Basel 2025 ([Stadt.Geschichte.Basel 9](https://doi.org/10.21255/sgb-09-486500)).",
     "[data/clean/Band9/76999/76999_3_Data.csv](../../data/clean/Band9/76999/76999_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/=8NHtWtORO6T5hrgOqqypw9](https://ark.dasch.swiss/ark:/72163/1/0856/=8NHtWtORO6T5hrgOqqypw9)",
     "https://reflekt.ch/recherchen/wem-gehoert-basel. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band9/76999/76999_3_Data.csv-metadata.json](../../data/clean/Band9/76999/76999_3_Data.csv-metadata.json)",
     "Stadt.Geschichte.Basel: Privatbesitz an Boden und Wohnraum in Basel, 2021. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/=8NHtWtORO6T5hrgOqqypw9>, letzte Aktualisierung: 20.12.2026.",
     "CC BY-SA 4.0",
     "[https://creativecommons.org/licenses/by-sa/4.0/](https://creativecommons.org/licenses/by-sa/4.0/)",
-    "2026-12-20 17:10:21"
+    "2026-12-20 19:46:34"
   ),
   stringsAsFactors = FALSE
 )

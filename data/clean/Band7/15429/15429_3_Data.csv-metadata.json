@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "15429_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/mekQXCiaTh6OjplG=HokYQa",
 	"dc:identifier": "m15429_3",
 	"dc:title": "Wohnbevölkerung im Kanton Basel-Stadt nach Religionszugehörigkeit und Herkunft, 1910–1970",
 	"dc:isPartOf": {
@@ -50,10 +51,10 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-19T17:52:04+0100",
+		"@value": "2026-12-20T19:46:29+0100",
 		"@type": "xs:dateTime"
 	},
-	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Wohnbevölkerung im Kanton Basel-Stadt nach Religionszugehörigkeit und Herkunft, 1910–1970. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/mekQXCiaTh6OjplG=HokYQa>, letzte Aktualisierung: 19.12.2026.",
+	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Wohnbevölkerung im Kanton Basel-Stadt nach Religionszugehörigkeit und Herkunft, 1910–1970. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/mekQXCiaTh6OjplG=HokYQa>, letzte Aktualisierung: 20.12.2026.",
 	"tableSchema": {
 		"columns": [
 			{

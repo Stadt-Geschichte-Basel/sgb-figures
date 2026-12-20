@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "22355_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/u=dX8JWFR=uL0=I4KPEl1wN",
 	"dc:identifier": "m22355_3",
 	"dc:title": "Grossratsmandate nach Parteien, 1911–1964",
 	"dc:isPartOf": {
@@ -50,7 +51,7 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-20T16:34:38+0100",
+		"@value": "2026-12-20T19:46:31+0100",
 		"@type": "xs:dateTime"
 	},
 	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Grossratsmandate nach Parteien, 1911–1964. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/u=dX8JWFR=uL0=I4KPEl1wN>, letzte Aktualisierung: 20.12.2026.",

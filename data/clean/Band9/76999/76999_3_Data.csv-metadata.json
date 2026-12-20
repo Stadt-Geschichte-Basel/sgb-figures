@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "76999_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/=8NHtWtORO6T5hrgOqqypw9",
 	"dc:identifier": "m76999_3",
 	"dc:title": "Privatbesitz an Boden und Wohnraum in Basel, 2021",
 	"dc:isPartOf": {
@@ -50,7 +51,7 @@
 		"@id": "https://creativecommons.org/licenses/by-sa/4.0/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-20T17:10:21+0100",
+		"@value": "2026-12-20T19:46:34+0100",
 		"@type": "xs:dateTime"
 	},
 	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Privatbesitz an Boden und Wohnraum in Basel, 2021. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/=8NHtWtORO6T5hrgOqqypw9>, letzte Aktualisierung: 20.12.2026.",

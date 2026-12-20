@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "42596_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/5xRemAk8RiqXo6rq1iMCVw2",
 	"dc:identifier": "m42596_3",
 	"dc:title": "Rheinhochwasser bei Basel-Schifflände, 1300–2021",
 	"dc:isPartOf": {
@@ -61,7 +62,7 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-20T17:09:17+0100",
+		"@value": "2026-12-20T19:46:34+0100",
 		"@type": "xs:dateTime"
 	},
 	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Rheinhochwasser bei Basel-Schifflände, 1300–2021. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/5xRemAk8RiqXo6rq1iMCVw2>, letzte Aktualisierung: 20.12.2026.",

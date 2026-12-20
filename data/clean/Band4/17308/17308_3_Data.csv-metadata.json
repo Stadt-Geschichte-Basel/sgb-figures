@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "17308_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/U9w5hTlUSk6AvMTtYoVhAQn",
 	"dc:identifier": "m17308_3",
 	"dc:title": "Bevölkerungsentwicklung und Pestepidemien, 1500–1700",
 	"dc:isPartOf": {
@@ -61,10 +62,10 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-19T17:52:29+0100",
+		"@value": "2026-12-20T19:46:29+0100",
 		"@type": "xs:dateTime"
 	},
-	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Bevölkerungsentwicklung und Pestepidemien, 1500–1700. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/U9w5hTlUSk6AvMTtYoVhAQn>, letzte Aktualisierung: 19.12.2026.",
+	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Bevölkerungsentwicklung und Pestepidemien, 1500–1700. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/U9w5hTlUSk6AvMTtYoVhAQn>, letzte Aktualisierung: 20.12.2026.",
 	"tableSchema": {
 		"columns": [
 			{

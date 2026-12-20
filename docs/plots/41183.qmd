@@ -230,6 +230,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -248,12 +249,13 @@ df <- data.frame(
     "Mittelalter",
     "Burkart, Lucas (Hg.): Stadt in Verhandlung. 1250–1530. Basel 2024 ([Stadt.Geschichte.Basel 3](https://doi.org/10.21255/sgb-03-345800)).",
     "[data/clean/Band3/41183/41183_3_Data.csv](../../data/clean/Band3/41183/41183_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/1p18W2P1SBmH891g2HTCdge](https://ark.dasch.swiss/ark:/72163/1/0856/1p18W2P1SBmH891g2HTCdge)",
     "Holzwart-Schäfer, Iris: Getreideanbau im Elsass, Versorgungslage Strassburgs und Basels und der Handel mit elsässischem Korn (14.–16. Jahrhundert), Tübingen 2000. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band3/41183/41183_3_Data.csv-metadata.json](../../data/clean/Band3/41183/41183_3_Data.csv-metadata.json)",
     "Stadt.Geschichte.Basel: Getreidepreise in Basel, Strassburg, Nürnberg und Köln, 1443–1500. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/1p18W2P1SBmH891g2HTCdge>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-20 17:07:50"
+    "2026-12-20 19:46:34"
   ),
   stringsAsFactors = FALSE
 )

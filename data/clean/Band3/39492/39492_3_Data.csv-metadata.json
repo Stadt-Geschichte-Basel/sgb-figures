@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "39492_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/V6n3BRlBTgy0r1vIcxAR1QC",
 	"dc:identifier": "m39492_3",
 	"dc:title": "Bürgeraufnahmen und Kriegsausgaben, 1360–1530",
 	"dc:isPartOf": {
@@ -53,7 +54,7 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-20T16:57:44+0100",
+		"@value": "2026-12-20T19:46:33+0100",
 		"@type": "xs:dateTime"
 	},
 	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Bürgeraufnahmen und Kriegsausgaben, 1360–1530. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/V6n3BRlBTgy0r1vIcxAR1QC>, letzte Aktualisierung: 20.12.2026.",

@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "26375_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/K2nH4cigT5KTewXIcZv4ygA",
 	"dc:identifier": "m26375_3",
 	"dc:title": "Hauptberuflich Beschäftigte im Dienstleistungssektor im Kanton Basel-Stadt, 1929–1965",
 	"dc:isPartOf": {
@@ -50,7 +51,7 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-20T16:40:34+0100",
+		"@value": "2026-12-20T19:46:32+0100",
 		"@type": "xs:dateTime"
 	},
 	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Hauptberuflich Beschäftigte im Dienstleistungssektor im Kanton Basel-Stadt, 1929–1965. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/K2nH4cigT5KTewXIcZv4ygA>, letzte Aktualisierung: 20.12.2026.",

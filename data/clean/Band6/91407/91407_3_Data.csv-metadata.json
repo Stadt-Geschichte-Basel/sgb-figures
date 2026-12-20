@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "91407_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/vVsuDg1mTrKeDgZkZ86QTAy",
 	"dc:identifier": "m91407_3",
 	"dc:title": "Mandate der Parteien bei Grossratswahlen, 1875–1914",
 	"dc:isPartOf": {
@@ -55,7 +56,7 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-20T18:04:53+0100",
+		"@value": "2026-12-20T19:46:38+0100",
 		"@type": "xs:dateTime"
 	},
 	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Mandate der Parteien bei Grossratswahlen, 1875–1914. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/vVsuDg1mTrKeDgZkZ86QTAy>, letzte Aktualisierung: 20.12.2026.",

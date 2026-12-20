@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "80380_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/bCCHgwbRTnG9qYDxUXrwlQQ",
 	"dc:identifier": "m80380_3",
 	"dc:title": "Auflage der Tageszeitungen in der Region Basel, 1966–2020",
 	"dc:isPartOf": {
@@ -58,7 +59,7 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-20T17:34:09+0100",
+		"@value": "2026-12-20T19:46:35+0100",
 		"@type": "xs:dateTime"
 	},
 	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Auflage der Tageszeitungen in der Region Basel, 1966–2020. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/bCCHgwbRTnG9qYDxUXrwlQQ>, letzte Aktualisierung: 20.12.2026.",

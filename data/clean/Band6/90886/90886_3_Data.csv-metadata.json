@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "90886_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/zcsWBJAdSh=hyHeRu1lf3Qg",
 	"dc:identifier": "m90886_3",
 	"dc:title": "Anteil der Erwerbstätigen in wichtigen Branchen, 1870 und 1910",
 	"dc:isPartOf": {
@@ -53,7 +54,7 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-20T17:55:37+0100",
+		"@value": "2026-12-20T19:46:37+0100",
 		"@type": "xs:dateTime"
 	},
 	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Anteil der Erwerbstätigen in wichtigen Branchen, 1870 und 1910. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/zcsWBJAdSh=hyHeRu1lf3Qg>, letzte Aktualisierung: 20.12.2026.",

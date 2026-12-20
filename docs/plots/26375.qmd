@@ -203,6 +203,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -221,12 +222,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Arni, Caroline (Hg.): Stadt an der Grenze in einer Zeit der Gefährdung. 1912–1966. Basel 2024 ([Stadt.Geschichte.Basel 7](https://doi.org/10.21255/sgb-07-663402)).",
     "[data/clean/Band7/26375/26375_3_Data.csv](../../data/clean/Band7/26375/26375_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/K2nH4cigT5KTewXIcZv4ygA](https://ark.dasch.swiss/ark:/72163/1/0856/K2nH4cigT5KTewXIcZv4ygA)",
     "Böhner, Martin: Die Eidgenössische Betriebszählung 1965 aus baslerischer Sicht, Basel 1968, S. 66f; Eidgenössisches Statistisches Amt (Hg.): Beschäftigte in den Gemeinden: nach Wirtschaftsfaktoren, Bern 1968 S. 59. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band7/26375/26375_3_Data.csv-metadata.json](../../data/clean/Band7/26375/26375_3_Data.csv-metadata.json)",
     "Stadt.Geschichte.Basel: Hauptberuflich Beschäftigte im Dienstleistungssektor im Kanton Basel-Stadt, 1929–1965. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/K2nH4cigT5KTewXIcZv4ygA>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-20 16:40:34"
+    "2026-12-20 19:46:32"
   ),
   stringsAsFactors = FALSE
 )

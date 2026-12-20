@@ -1,7 +1,7 @@
 ---
 title: "Bevölkerungsentwicklung und Pestepidemien, 1500–1700"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-19
+date-modified: 2026-12-20
 volume: "Burghartz, Susanna (Hg.): Aufbrüche, Krisen, Transformationen. 1510–1790. Basel 2024 (Stadt.Geschichte.Basel 4)."
 vol_short: "Stadt.Geschichte.Basel 4"
 plotid: "abb17308"
@@ -213,6 +213,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -231,12 +232,13 @@ df <- data.frame(
     "Frühe Neuzeit",
     "Burghartz, Susanna (Hg.): Aufbrüche, Krisen, Transformationen. 1510–1790. Basel 2024 ([Stadt.Geschichte.Basel 4](https://doi.org/10.21255/sgb-04-283636)).",
     "[data/clean/Band4/17308/17308_3_Data.csv](../../data/clean/Band4/17308/17308_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/U9w5hTlUSk6AvMTtYoVhAQn](https://ark.dasch.swiss/ark:/72163/1/0856/U9w5hTlUSk6AvMTtYoVhAQn)",
     "Gschwind, Franz: Bevölkerungsentwicklung und Wirtschaftsstruktur der Landschaft Basel im 18. Jahrhundert. Ein historisch-demographischer Beitrag zur Sozial- und Wirtschaftsgeschichte mit besonderer Berücksichtigung der langfristigen Bevölkerungsentwicklung von Stadt (seit 1100) und Landschaft (seit 1500). Basel, Liestal 1977, S. 172–174. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band4/17308/17308_3_Data.csv-metadata.json](../../data/clean/Band4/17308/17308_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Bevölkerungsentwicklung und Pestepidemien, 1500–1700. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/U9w5hTlUSk6AvMTtYoVhAQn>, letzte Aktualisierung: 19.12.2026.",
+    "Stadt.Geschichte.Basel: Bevölkerungsentwicklung und Pestepidemien, 1500–1700. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/U9w5hTlUSk6AvMTtYoVhAQn>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-19 17:52:29"
+    "2026-12-20 19:46:29"
   ),
   stringsAsFactors = FALSE
 )

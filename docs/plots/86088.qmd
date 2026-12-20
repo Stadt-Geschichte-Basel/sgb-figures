@@ -191,6 +191,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -209,12 +210,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 ([Stadt.Geschichte.Basel 8](https://doi.org/10.21255/sgb-08-796384)).",
     "[data/clean/Band8/86088/86088_3_Data.csv](../../data/clean/Band8/86088/86088_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/0s1FubvyRomE7qpXfQumYge](https://ark.dasch.swiss/ark:/72163/1/0856/0s1FubvyRomE7qpXfQumYge)",
     "Statistisches Amt des Kantons Basel-Stadt. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band8/86088/86088_3_Data.csv-metadata.json](../../data/clean/Band8/86088/86088_3_Data.csv-metadata.json)",
     "Stadt.Geschichte.Basel: Religionszugehörigkeiten in Basel-Stadt, 1950–2020. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/0s1FubvyRomE7qpXfQumYge>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-20 17:40:25"
+    "2026-12-20 19:46:36"
   ),
   stringsAsFactors = FALSE
 )

@@ -1,7 +1,7 @@
 ---
 title: "Der Fahrzeugbestand in Basel-Stadt, 1920–2022"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-19
+date-modified: 2026-12-20
 volume: "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 (Stadt.Geschichte.Basel 8)."
 vol_short: "Stadt.Geschichte.Basel 8"
 plotid: "abb77089"
@@ -176,6 +176,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -194,12 +195,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 ([Stadt.Geschichte.Basel 8](https://doi.org/10.21255/sgb-08-796384)).",
     "[data/clean/Band8/77089/77089_3_Data.csv](../../data/clean/Band8/77089/77089_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/6pMDkcmFRji=2sT6jBLieAu](https://ark.dasch.swiss/ark:/72163/1/0856/6pMDkcmFRji=2sT6jBLieAu)",
     "Statistisches Jahrbuch des Kantons Basel-Stadt 1920--2022; Statistisches Amt des Kantons Basel-Stadt: Fahrzeugbestand seit 1950 (T11.1.01), https://statistik.bs.ch/files/webtabellen/t11-1-01.xlsx. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band8/77089/77089_3_Data.csv-metadata.json](../../data/clean/Band8/77089/77089_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Der Fahrzeugbestand in Basel-Stadt, 1920–2022. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/6pMDkcmFRji=2sT6jBLieAu>, letzte Aktualisierung: 19.12.2026.",
+    "Stadt.Geschichte.Basel: Der Fahrzeugbestand in Basel-Stadt, 1920–2022. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/6pMDkcmFRji=2sT6jBLieAu>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-19 18:07:36"
+    "2026-12-20 19:46:34"
   ),
   stringsAsFactors = FALSE
 )

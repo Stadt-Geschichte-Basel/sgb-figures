@@ -1,7 +1,7 @@
 ---
 title: "Die Bevölkerung von Basel-Stadt, 1912–1966"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-19
+date-modified: 2026-12-20
 volume: "Arni, Caroline (Hg.): Stadt an der Grenze in einer Zeit der Gefährdung. 1912–1966. Basel 2024 (Stadt.Geschichte.Basel 7)."
 vol_short: "Stadt.Geschichte.Basel 7"
 plotid: "abb21433"
@@ -174,6 +174,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -192,12 +193,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Arni, Caroline (Hg.): Stadt an der Grenze in einer Zeit der Gefährdung. 1912–1966. Basel 2024 ([Stadt.Geschichte.Basel 7](https://doi.org/10.21255/sgb-07-663402)).",
     "[data/clean/Band7/21433/21433_3_Data.csv](../../data/clean/Band7/21433/21433_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/9g8Te8nhQNKZDm22pjpQ=gF](https://ark.dasch.swiss/ark:/72163/1/0856/9g8Te8nhQNKZDm22pjpQ=gF)",
     "Statistisches Jahrbuch des Kantons Basel-Stadt 1970, S. 21. Daten für das Jahr 1912 aus dem Statistischen Jahrbuch des Kantons Basel Stadt 1921, S. 34. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band7/21433/21433_3_Data.csv-metadata.json](../../data/clean/Band7/21433/21433_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Die Bevölkerung von Basel-Stadt, 1912–1966. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/9g8Te8nhQNKZDm22pjpQ=gF>, letzte Aktualisierung: 19.12.2026.",
+    "Stadt.Geschichte.Basel: Die Bevölkerung von Basel-Stadt, 1912–1966. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/9g8Te8nhQNKZDm22pjpQ=gF>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-19 18:56:27"
+    "2026-12-20 19:46:31"
   ),
   stringsAsFactors = FALSE
 )

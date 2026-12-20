@@ -175,6 +175,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -193,12 +194,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 ([Stadt.Geschichte.Basel 8](https://doi.org/10.21255/sgb-08-796384)).",
     "[data/clean/Band8/82338/82338_3_Data.csv](../../data/clean/Band8/82338/82338_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/fcx8Ve61SOmRn1y6qMV5bAc](https://ark.dasch.swiss/ark:/72163/1/0856/fcx8Ve61SOmRn1y6qMV5bAc)",
     "Bundesamt für Statistik, Staatssekretariat für Wirtschaft 2024: Arbeitslose nach Kanton. Jahresdurchschnitt. https://www.bfs.admin.ch/asset/de/30245369. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band8/82338/82338_3_Data.csv-metadata.json](../../data/clean/Band8/82338/82338_3_Data.csv-metadata.json)",
     "Stadt.Geschichte.Basel: Arbeitslosenquote der Kantone Basel-Stadt, Genf und Zürich sowie der gesamten Schweiz, 1973–2002. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/fcx8Ve61SOmRn1y6qMV5bAc>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-20 17:37:18"
+    "2026-12-20 19:46:36"
   ),
   stringsAsFactors = FALSE
 )
