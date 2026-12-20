@@ -50,5 +50,6 @@ meta21912 <- annotate(
   coverage = "20. Jahrhundert",
   source = "Statistisches Jahrbuch des Kantons Basel-Stadt, diverse Jahrgänge. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m21912_1", "m21912_2", "m77023_1", "m77023_2", "m77023_3")
+  relation = c("m21912_1", "m21912_2", "m77023_1", "m77023_2", "m77023_3"),
+  ark_media_suffix = "fsk15Y3_T5mP_V=111RRtgK"
 )

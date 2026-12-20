@@ -1,7 +1,7 @@
 ---
 title: "Vertretung Basel-Stadt im Nationalrat, 1963–2023"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-18
+date-modified: 2026-12-20
 volume: "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 (Stadt.Geschichte.Basel 8)."
 vol_short: "Stadt.Geschichte.Basel 8"
 plotid: "abb80238_7"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/80238'
     text: abb80238 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/RMdEZNlySt6j4ho5D4BCQQo'
+    text: abb80238 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -200,7 +210,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb80238 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb80238.html))",
+    "abb80238 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/RMdEZNlySt6j4ho5D4BCQQo) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb80238.html))",
     "Vertretung Basel-Stadt im Nationalrat, 1963–2023",
     "In den 1960er-Jahren verfügte Basel-Stadt über acht Nationalratssitze, ab den Wahlen 1971 sank die Vertretung auf sieben, 1983 auf sechs, 2003 auf fünf, 2023 auf vier. Da in anderen Kantonen die Bevölkerung stark zunahm, war der Stadtkanton immer schwächer vertreten. Relativ konstant blieb die Balance der politischen Vertretung: Basel-Stadt schickte stets ähnlich viele Linke und Bürgerliche in die Grosse Kammer nach Bern.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -212,10 +222,10 @@ df <- data.frame(
     "[data/clean/Band8/80238/80238_9_Data.csv](../../data/clean/Band8/80238/80238_9_Data.csv)",
     "Kanton Basel-Stadt: nationale und kantonale Wahlen seit 1919, Bundesamt für Statistik, je-d-17.02.01_12BS, online: https://www.bfs.admin.ch/bfs/de/home/statistiken/kataloge-datenbanken/tabellen.assetdetail.14836245.html. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band8/80238/80238_9_Data.csv-metadata.json](../../data/clean/Band8/80238/80238_9_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Vertretung Basel-Stadt im Nationalrat, 1963–2023. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb80238.html#m80238_9>, letzte Aktualisierung: 18.12.2026.",
+    "Stadt.Geschichte.Basel: Vertretung Basel-Stadt im Nationalrat, 1963–2023. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/_zUz00phShyTQKhp=vqkdg0>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-18 16:36:17"
+    "2026-12-20 17:26:21"
   ),
   stringsAsFactors = FALSE
 )

@@ -1,7 +1,7 @@
 ---
 title: "Die ausländische Wohnbevölkerung von Basel-Stadt nach Heimatnation, 1920–1965"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-18
+date-modified: 2026-12-20
 volume: "Arni, Caroline (Hg.): Stadt an der Grenze in einer Zeit der Gefährdung. 1912–1966. Basel 2024 (Stadt.Geschichte.Basel 7)."
 vol_short: "Stadt.Geschichte.Basel 7"
 plotid: "abb21535"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/21535'
     text: abb21535 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/x3vxhAOcQYGC2eP_S8yt9gh'
+    text: abb21535 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -158,7 +168,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb21535 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb21535.html))",
+    "abb21535 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/x3vxhAOcQYGC2eP_S8yt9gh) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb21535.html))",
     "Die ausländische Wohnbevölkerung von Basel-Stadt nach Heimatnation, 1920–1965",
     "Der Anteil der deutschen Staatsangehörigen an der in Basel wohnhaften ausländischen Bevölkerung nahm kontinuierlich ab, jener der italienischen insbesondere in den 1960er-Jahren deutlich zu. Da die Volkszählungen im Dezember stattfanden, waren die ‹Saisonniers›, die sich maximal neun Monate am Stück im Land aufhalten durften, meist nicht eingerechnet. Mit ihnen war die Zahl der italienischen Staatsangehörigen vor allem in den Sommermonaten noch weitaus höher. Ab 1964 fanden die Spanierinnen und Spanier, deren Zahl ab Mitte der 1960er-Jahren deutlich anstieg, separat Eingang ins Statistische Jahrbuch. Vorher wurden sie zur Kategorie ‹Übriges Ausland› gerechnet.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -170,10 +180,10 @@ df <- data.frame(
     "[data/clean/Band7/21535/21535_3_Data.csv](../../data/clean/Band7/21535/21535_3_Data.csv)",
     "Statistisches Jahrbuch des Kantons Basel-Stadt 1966, S. 32. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band7/21535/21535_3_Data.csv-metadata.json](../../data/clean/Band7/21535/21535_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Die ausländische Wohnbevölkerung von Basel-Stadt nach Heimatnation, 1920–1965. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb21535.html#m21535_3>, letzte Aktualisierung: 18.12.2026.",
+    "Stadt.Geschichte.Basel: Die ausländische Wohnbevölkerung von Basel-Stadt nach Heimatnation, 1920–1965. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/6sR9D=__TgaXeEaeKiC9=gM>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-18 16:36:12"
+    "2026-12-20 16:22:31"
   ),
   stringsAsFactors = FALSE
 )

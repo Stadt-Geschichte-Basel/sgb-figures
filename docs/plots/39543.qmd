@@ -1,7 +1,7 @@
 ---
 title: "Verbannungsurteile, 1376–1455"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-18
+date-modified: 2026-12-20
 volume: "Burkart, Lucas (Hg.): Stadt in Verhandlung. 1250–1530. Basel 2024 (Stadt.Geschichte.Basel 3)."
 vol_short: "Stadt.Geschichte.Basel 3"
 plotid: "abb39543"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/39543'
     text: abb39543 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/uCRnx7SITvKbB4CWcuUJFAl'
+    text: abb39543 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -191,7 +201,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb39543 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb39543.html))",
+    "abb39543 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/uCRnx7SITvKbB4CWcuUJFAl) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb39543.html))",
     "Verbannungsurteile, 1376–1455",
     "Die weitaus umfangreichste Urteilskategorie bildeten über den ganzen Zeitraum die Wundtaten, auch Totschläge waren häufig. Demzufolge waren mehr als die Hälfte aller Verbannungen auf Gewalttaten zurückzuführen, obwohl diese im Gegensatz etwa zu Eigentumsdelikten nicht ehrrührig waren (Hagemann 1981, Bd. 1, S. 155f.; Wackernagel 1907-1924, Bd. 2.1, S. 345; Rippmann; Simon-Murscheid 1991, S. 24). Der Frauenanteil unter den Verbannten stieg im Verlauf der untersuchten Zeit tendenziell an, wobei die Täterinnen von Sexualdelikten in der zweiten Hälfte die Täterinnen von Eigentumsdelikten als die grösste Gruppe ablösten (Datengrundlage: Simon-Muscheid 1991, S. 30f.)",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -203,10 +213,10 @@ df <- data.frame(
     "[data/clean/Band3/39543/39543_3_Data.csv](../../data/clean/Band3/39543/39543_3_Data.csv)",
     "Simon-Muscheid, Katharina: Gewalt und Ehre im spätmittelalterlichen Handwerk am Beispiel Basels, in: Zeitschrift für historische Forschung 18, 1991, S. 1–31, hier S. 30 f. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band3/39543/39543_3_Data.csv-metadata.json](../../data/clean/Band3/39543/39543_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Verbannungsurteile, 1376–1455. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb39543.html#m39543_3>, letzte Aktualisierung: 18.12.2026.",
+    "Stadt.Geschichte.Basel: Verbannungsurteile, 1376–1455. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/PwQiflMnQFituwkXHnFIqA4>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-18 16:36:15"
+    "2026-12-20 16:59:04"
   ),
   stringsAsFactors = FALSE
 )

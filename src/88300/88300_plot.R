@@ -135,10 +135,12 @@ write_info_page(
   plot_id = 88300,
   volume = 8,
   csv_suffix = c(2, 3),
+  ark_parent_suffix = "dBfiSncOQLOL_PcryVXTlw_"
 )
 
 # Export ---------------------
 
 export_plot(plot88300, 8, 120, 88,
-  plot_suffix = 1
+  plot_suffix = 1,
+  ark_parent_suffix = "dBfiSncOQLOL_PcryVXTlw_"
 )

@@ -1,7 +1,7 @@
 ---
 title: "Ausgestellte Arbeitsbewilligungen an Grenzgängerinnen und Grenzgänger im Kanton Basel-Stadt, 1927–1962"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-18
+date-modified: 2026-12-20
 volume: "Arni, Caroline (Hg.): Stadt an der Grenze in einer Zeit der Gefährdung. 1912–1966. Basel 2024 (Stadt.Geschichte.Basel 7)."
 vol_short: "Stadt.Geschichte.Basel 7"
 plotid: "abb26896"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/26896'
     text: abb26896 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/lwLKK5iBRX6jzgUpOCvHUgX'
+    text: abb26896 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -150,7 +160,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb26896 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb26896.html))",
+    "abb26896 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/lwLKK5iBRX6jzgUpOCvHUgX) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb26896.html))",
     "Ausgestellte Arbeitsbewilligungen an Grenzgängerinnen und Grenzgänger im Kanton Basel-Stadt, 1927–1962",
     "Die Zahl der ausgestellten Bewilligungen folgt den jeweiligen Konjunkturen: Ab 1932 nahm sie stetig ab. Während des Zweiten Weltkriegs arbeiteten nur noch einzelne Grenzgängerinnen und Grenzgänger in Basel. Auffällig ist insbesondere die starke Zunahme nach 1953.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -162,10 +172,10 @@ df <- data.frame(
     "[data/clean/Band7/26896/26896_3_Data.csv](../../data/clean/Band7/26896/26896_3_Data.csv)",
     "Banz, Marcel: Die deutschen und französischen Grenzgänger auf dem baselstädtischen Arbeitsmarkt, Basel 1964. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band7/26896/26896_3_Data.csv-metadata.json](../../data/clean/Band7/26896/26896_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Ausgestellte Arbeitsbewilligungen an Grenzgängerinnen und Grenzgänger im Kanton Basel-Stadt, 1927–1962. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb26896.html#m26896_3>, letzte Aktualisierung: 18.12.2026.",
+    "Stadt.Geschichte.Basel: Ausgestellte Arbeitsbewilligungen an Grenzgängerinnen und Grenzgänger im Kanton Basel-Stadt, 1927–1962. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/zLjQXfnaRXSiDD9Y=acDng=>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-18 16:36:14"
+    "2026-12-20 16:42:15"
   ),
   stringsAsFactors = FALSE
 )

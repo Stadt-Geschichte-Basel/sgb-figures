@@ -49,5 +49,6 @@ meta92492 <- annotate(
   coverage = "19. Jahrhundert",
   source = "Mitteilungen des Statistischen Amtes Basel-Stadt, Nr. 28, Basel 1924. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m92492_1", "m92492_2")
+  relation = c("m92492_1", "m92492_2"),
+  ark_media_suffix = "tEPxtQtERLuXzMOtb_soVAW"
 )

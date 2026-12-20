@@ -64,5 +64,6 @@ meta42596 <- annotate(
   coverage = "Mittelalter",
   source = "Wetter, O., Pfister, C., Weingartner, R. u.a.: The largest floods in the High Rhine basin since 1268 assessed from documentary and instrmental evidence, in: Hydrological Sciences Journal 56 (5), 2011, S. 733-758. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m42596_1", "m42596_2")
+  relation = c("m42596_1", "m42596_2"),
+  ark_media_suffix = "5xRemAk8RiqXo6rq1iMCVw2"
 )

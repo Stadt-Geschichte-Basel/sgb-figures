@@ -53,10 +53,10 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-18T16:36:20+0100",
+		"@value": "2026-12-20T17:58:36+0100",
 		"@type": "xs:dateTime"
 	},
-	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Exporte in die wichtigsten Zielländer, 1900. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb90894.html#m90894_3>, letzte Aktualisierung: 18.12.2026.",
+	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Exporte in die wichtigsten Zielländer, 1900. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/o2jmZQ1eT3a9GPyO=C4SRgl>, letzte Aktualisierung: 20.12.2026.",
 	"tableSchema": {
 		"columns": [
 			{

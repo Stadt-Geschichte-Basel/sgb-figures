@@ -1,7 +1,7 @@
 ---
 title: "Rheinhochwasser bei Basel-Schifflände, 1300–2021"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-18
+date-modified: 2026-12-20
 volume: "Burkart, Lucas (Hg.): Stadt in Verhandlung. 1250–1530. Basel 2024 (Stadt.Geschichte.Basel 3)."
 vol_short: "Stadt.Geschichte.Basel 3"
 plotid: "abb42596"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/42596'
     text: abb42596 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/ODYLFE5dTkODPuRuzXxB5wM'
+    text: abb42596 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -194,7 +204,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb42596 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb42596.html))",
+    "abb42596 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/ODYLFE5dTkODPuRuzXxB5wM) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb42596.html))",
     "Rheinhochwasser bei Basel-Schifflände, 1300–2021",
     "Visualisierung der rekonstruierten und gemessenen Hochwasserstände. Gelbe Balken: die Kanderkorrektion (ab 1714) und die Juragewässerkorrektion (ab 1878). Rote Kurve: 100-jähriges gleitendes Hochwasserabflussmittel der rekonstruierten sowie aller gemessenen Jahresabflussmaxima. Graue Balken: 100-jähriges gleitendes Hochwasserabflussmittel der rekonstruierten sowie der höchsten gemessenen Jahresabflussmaxima.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -206,10 +216,10 @@ df <- data.frame(
     "[data/clean/Band3/42596/42596_3_Data.csv](../../data/clean/Band3/42596/42596_3_Data.csv)",
     "Wetter, O., Pfister, C., Weingartner, R. u.a.: The largest floods in the High Rhine basin since 1268 assessed from documentary and instrmental evidence, in: Hydrological Sciences Journal 56 (5), 2011, S. 733-758. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band3/42596/42596_3_Data.csv-metadata.json](../../data/clean/Band3/42596/42596_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Rheinhochwasser bei Basel-Schifflände, 1300–2021. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb42596.html#m42596_3>, letzte Aktualisierung: 18.12.2026.",
+    "Stadt.Geschichte.Basel: Rheinhochwasser bei Basel-Schifflände, 1300–2021. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/5xRemAk8RiqXo6rq1iMCVw2>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-18 16:36:16"
+    "2026-12-20 17:09:17"
   ),
   stringsAsFactors = FALSE
 )

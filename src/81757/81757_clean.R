@@ -49,5 +49,6 @@ meta81757 <- annotate(
   coverage = "20. Jahrhundert",
   source = "Statistisches Amt Kanton Basel-Stadt. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m81757_1", "m81757_2")
+  relation = c("m81757_1", "m81757_2"),
+  ark_media_suffix = "zueVAZRlQ0=zWYttnYbMLAA"
 )

@@ -1,7 +1,7 @@
 ---
 title: "Stimmberechtigte und Gesamtbevölkerung, 1870–1910"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-18
+date-modified: 2026-12-20
 volume: "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 (Stadt.Geschichte.Basel 6)."
 vol_short: "Stadt.Geschichte.Basel 6"
 plotid: "abb91203"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/91203'
     text: abb91203 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/x_M9VwlnQCiB4vT1FE_svQl'
+    text: abb91203 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -151,7 +161,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb91203 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb91203.html))",
+    "abb91203 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/x_M9VwlnQCiB4vT1FE_svQl) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb91203.html))",
     "Stimmberechtigte und Gesamtbevölkerung, 1870–1910",
     "Auch wenn das Stimm- und Wahlrecht nach 1875 erweitert wurde, repräsentierten die Stimmberechtigten nur einen Bruchteil der Gesamtbevölkerung. Die Zahlen zur Bevölkerung stammen aus den ‹Mitteilungen des Statistischen Amtes Basel-Stadt›, Nr. 28, Basel 1924, jene zur Anzahl Stimmberechtigter aus dem ‹Kantons-Blatt Basel-Stadt›.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -163,10 +173,10 @@ df <- data.frame(
     "[data/clean/Band6/91203/91203_3_Data.csv](../../data/clean/Band6/91203/91203_3_Data.csv)",
     "Mitteilungen des Statistischen Amtes Basel-Stadt, Nr. 28, Basel 1924; Kantons-Blatt Basel-Stadt. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band6/91203/91203_3_Data.csv-metadata.json](../../data/clean/Band6/91203/91203_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Stimmberechtigte und Gesamtbevölkerung, 1870–1910. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb91203.html#m91203_3>, letzte Aktualisierung: 18.12.2026.",
+    "Stadt.Geschichte.Basel: Stimmberechtigte und Gesamtbevölkerung, 1870–1910. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/9P1YPW7ySySTQQTOxSigrAd>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-18 16:36:20"
+    "2026-12-20 18:01:37"
   ),
   stringsAsFactors = FALSE
 )

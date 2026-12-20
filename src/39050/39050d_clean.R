@@ -49,5 +49,6 @@ meta39050d <- annotate(
   coverage = "Mittelalter",
   source = "Harms, Bernhard: Die Münz- und Geldpolitik der Stadt Basel im Mittelalter, Tübingen 1907, S. 640–672. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m39050_6", "m39050_10")
+  relation = c("m39050_6", "m39050_10"),
+  ark_media_suffix = "cSt2sAyPSQ2c0XfAL=MAwwf"
 )

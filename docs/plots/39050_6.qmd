@@ -1,7 +1,7 @@
 ---
 title: "Einnahmen der Stadt Basel ab 1424"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-18
+date-modified: 2026-12-20
 volume: "Burkart, Lucas (Hg.): Stadt in Verhandlung. 1250–1530. Basel 2024 (Stadt.Geschichte.Basel 3)."
 vol_short: "Stadt.Geschichte.Basel 3"
 plotid: "abb39050_6"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/39050'
     text: abb39050 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/SQMsK0X4Sf=KHkUtyr1GcwF'
+    text: abb39050 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -273,7 +283,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb39050 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb39050.html))",
+    "abb39050 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/SQMsK0X4Sf=KHkUtyr1GcwF) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb39050.html))",
     "Einnahmen der Stadt Basel ab 1424",
     "Die Einnahmen sind jeweils getrennt dargestellt nach ausserordentlichen Einnahmen (direkte Steuern und Anleihen; letztere aufgeschlüsselt nach an den Gläubiger gebundene Leibrenten und verkäufliche Renten) und laufenden Einnahmen (indirekte Steuern und Zölle). Alle Einnahmen in Basler Pfund.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -285,10 +295,10 @@ df <- data.frame(
     "[data/clean/Band3/39050/39050_9_Data.csv](../../data/clean/Band3/39050/39050_9_Data.csv)",
     "Harms, Bernhard: Die Münz- und Geldpolitik der Stadt Basel im Mittelalter, Tübingen 1907, S. 640–672. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band3/39050/39050_9_Data.csv-metadata.json](../../data/clean/Band3/39050/39050_9_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Einnahmen der Stadt Basel ab 1424. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb39050.html#m39050_9>, letzte Aktualisierung: 18.12.2026.",
+    "Stadt.Geschichte.Basel: Einnahmen der Stadt Basel ab 1424. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/cSt2sAyPSQ2c0XfAL=MAwwf>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-18 16:36:15"
+    "2026-12-20 16:55:10"
   ),
   stringsAsFactors = FALSE
 )
@@ -359,7 +369,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb39050 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb39050.html))",
+    "abb39050 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/SQMsK0X4Sf=KHkUtyr1GcwF) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb39050.html))",
     "Einnahmen der Stadt Basel ab 1424",
     "Die Einnahmen sind jeweils getrennt dargestellt nach ausserordentlichen Einnahmen (direkte Steuern und Anleihen; letztere aufgeschlüsselt nach an den Gläubiger gebundene Leibrenten und verkäufliche Renten) und laufenden Einnahmen (indirekte Steuern und Zölle). Alle Einnahmen in Basler Pfund.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -371,10 +381,10 @@ df <- data.frame(
     "[data/clean/Band3/39050/39050_10_Data.csv](../../data/clean/Band3/39050/39050_10_Data.csv)",
     "Harms, Bernhard: Die Münz- und Geldpolitik der Stadt Basel im Mittelalter, Tübingen 1907, S. 640–672. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band3/39050/39050_10_Data.csv-metadata.json](../../data/clean/Band3/39050/39050_10_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Einnahmen der Stadt Basel ab 1424. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb39050.html#m39050_10>, letzte Aktualisierung: 18.12.2026.",
+    "Stadt.Geschichte.Basel: Einnahmen der Stadt Basel ab 1424. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/c4cjqmRgTg2AFjWjUYsHZQs>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-18 16:36:15"
+    "2026-12-20 16:55:10"
   ),
   stringsAsFactors = FALSE
 )

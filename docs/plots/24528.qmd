@@ -1,7 +1,7 @@
 ---
 title: "Temperaturabweichungen in °C, 1444–2011"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-18
+date-modified: 2026-12-20
 volume: "Burghartz, Susanna (Hg.): Aufbrüche, Krisen, Transformationen. 1510–1790. Basel 2024 (Stadt.Geschichte.Basel 4)."
 vol_short: "Stadt.Geschichte.Basel 4"
 plotid: "abb24528"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/24528'
     text: abb24528 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/x0nvt5R=QyuBQchEoGta0Ao'
+    text: abb24528 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -219,7 +229,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb24528 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb24528.html))",
+    "abb24528 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/x0nvt5R=QyuBQchEoGta0Ao) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb24528.html))",
     "Temperaturabweichungen in °C, 1444–2011",
     "Die Temperaturrekonstruktion zeigt, dass die Anomalie im Jahr 1540, der keine langanhaltende Klimaerwärmung folgte, sogar den «bisher heissesten» Sommer 2003 übertraf.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -231,10 +241,10 @@ df <- data.frame(
     "[data/clean/Band4/24528/24528_3_Data.csv](../../data/clean/Band4/24528/24528_3_Data.csv)",
     "Wetter, Oliver; Pfister, Christian: Spring–summer Temperatures Reconstructed for Northern Switzerland and Southwestern Germany from Winter Rye Harvest Dates, 1454–1970, in: Climate of the Past 7 (4), 2011, S. 1307–1326. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band4/24528/24528_3_Data.csv-metadata.json](../../data/clean/Band4/24528/24528_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Temperaturabweichungen in °C, 1444–2011. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb24528.html#m24528_3>, letzte Aktualisierung: 18.12.2026.",
+    "Stadt.Geschichte.Basel: Temperaturabweichungen in °C, 1444–2011. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/=NbicaFXSxaT8FUw=PmezA9>, letzte Aktualisierung: 20.12.2026.",
     "In Copyright",
     "[https://rightsstatements.org/vocab/InC-RUU/1.0/](https://rightsstatements.org/vocab/InC-RUU/1.0/)",
-    "2026-12-18 16:36:13"
+    "2026-12-20 16:36:49"
   ),
   stringsAsFactors = FALSE
 )

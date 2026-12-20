@@ -181,11 +181,13 @@ write_info_page(
   plot_id = 39050,
   volume = 3,
   csv_suffix = c(4, 5),
-  plot_suffix = 1
+  plot_suffix = 1,
+  ark_parent_suffix = "SQMsK0X4Sf=KHkUtyr1GcwF"
 )
 
 # Export ---------------------
 
 export_plot(plot39050ab, 3, 175, 139,
-  plot_suffix = 1
+  plot_suffix = 1,
+  ark_parent_suffix = "SQMsK0X4Sf=KHkUtyr1GcwF"
 )

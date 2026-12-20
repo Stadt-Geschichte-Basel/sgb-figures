@@ -1,7 +1,7 @@
 ---
 title: "Bevölkerungsentwicklung in den Kantonen Basel-Stadt und Basel-Landschaft, 1940–2020"
 subtitle: Plot and Data Preview
-date-modified: 2026-12-18
+date-modified: 2026-12-20
 volume: "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 (Stadt.Geschichte.Basel 8)."
 vol_short: "Stadt.Geschichte.Basel 8"
 plotid: "abb77733"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/77733'
     text: abb77733 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/r32EKgQ_SyO6g=qhe4=MtAY'
+    text: abb77733 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -166,7 +176,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb77733 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb77733.html))",
+    "abb77733 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/r32EKgQ_SyO6g=qhe4=MtAY) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb77733.html))",
     "Bevölkerungsentwicklung in den Kantonen Basel-Stadt und Basel-Landschaft, 1940–2020",
     "Während der Kanton Basel-Stadt nach 1970 einen markanten Rückgang verzeichnete, nahm die Bevölkerung in Basel-Landschaft kontinuierlich zu. Viele junge Familien zog es in die Agglomeration, wo der Traum vom Eigenheim noch finanzierbar war. Die Entwicklung der Wohnbevölkerung veranschaulicht den Trend der Stadtflucht, der im 21. Jahrhundert abflaute.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -178,10 +188,10 @@ df <- data.frame(
     "[data/clean/Band8/77733/77733_3_Data.csv](../../data/clean/Band8/77733/77733_3_Data.csv)",
     "Statistisches Jahrbuch des Kantons Basel-Stadt, diverse Jahrgänge. Moll, Christa; Sandtner, Martin; Saner, Dorothea: Zahlenmeer – mehr als Zahlen. Basel-Stadt – 100 Jahre statistisch begleitet, Basel 2002, Anhang 2.1. https://statistik.bl.ch/web_portal/1_9. https://statistik.bl.ch/web_portal/1_1_3?sheet=6&Jahr=34. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band8/77733/77733_3_Data.csv-metadata.json](../../data/clean/Band8/77733/77733_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Bevölkerungsentwicklung in den Kantonen Basel-Stadt und Basel-Landschaft, 1940–2020. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb77733.html#m77733_3>, letzte Aktualisierung: 18.12.2026.",
+    "Stadt.Geschichte.Basel: Bevölkerungsentwicklung in den Kantonen Basel-Stadt und Basel-Landschaft, 1940–2020. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/I12QcU2cT9CbcnWeEL5FNwj>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-12-18 16:36:16"
+    "2026-12-20 17:16:27"
   ),
   stringsAsFactors = FALSE
 )
