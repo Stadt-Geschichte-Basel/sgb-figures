@@ -102,7 +102,7 @@ npm run format
 
 ## Usage
 
-These data are openly available to everyone and can be used for any research or educational purpose. For working with the generated plots and data in your own research without having to alter the R code, we recommend referring to the [DaSCH project](https://ark.dasch.swiss/ark:/72163/1/0856) for full metadata and production-ready files. If you use the code and data stored in this repository in your research, please cite as specified in [CITATION.cff](CITATION.cff). The following citation formats are also available through _Zenodo:_
+These data are openly available to everyone and can be used for any research or educational purpose. If you want to work with the generated plots and data in your own research but do not have to adapt the codebase of this repository, we recommend using the [production-ready data archived at DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856) including full metadata directly. If you use the code and data stored in this repository in your research, please cite as specified in [CITATION.cff](CITATION.cff). The following citation formats are also available through _Zenodo:_
 
 ```bash
 # BibTeX
