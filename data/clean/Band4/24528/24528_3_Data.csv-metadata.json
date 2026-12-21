@@ -62,10 +62,10 @@
 		"@id": "https://rightsstatements.org/vocab/InC-RUU/1.0/"
 	},
 	"dc:modified": {
-		"@value": "2026-12-20T19:46:31+0100",
+		"@value": "2026-12-21T15:50:07+0100",
 		"@type": "xs:dateTime"
 	},
-	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Temperaturabweichungen in °C, 1444–2011. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/=NbicaFXSxaT8FUw=PmezA9>, letzte Aktualisierung: 20.12.2026.",
+	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Temperaturabweichungen in °C, 1444–2011. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/=NbicaFXSxaT8FUw=PmezA9>, letzte Aktualisierung: 21.12.2026.",
 	"tableSchema": {
 		"columns": [
 			{
