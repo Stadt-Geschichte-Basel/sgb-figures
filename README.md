@@ -25,11 +25,11 @@ This repository stores data and R code used by the [Team for Research Data Manag
 
 One task of the Stadt.Geschichte.Basel RDM team is to provide visualisations for data used by the individual authors to support their arguments. Using raw data provided by the researchers, the RDM team created maps, diagrams, and other types of visualisations for publication in the [print](https://www.merianverlag.ch/buecher/stadt.geschichte.basel.html) and [online (OA)](https://emono.unibas.ch/stadtgeschichtebasel) versions of Stadt.Geschichte.Basel.
 
-In support of open research with FAIR data, the RDM team developed a [research data platform](https://forschung.stadtgeschichtebasel.ch) to ensure open, long-term access to sources and research data regarding the history of Basel. The platform facilitates access to the data behind the publication, with metadata annotation following the [Manual for Creating Non-Discriminatory Metadata for Historical Sources and Research Data](https://maehr.github.io/diskriminierungsfreie-metadaten/) developed by Stadt.Geschichte.Basel. Long-term preservation is realised in cooperation with [DaSCH](https://dasch.swiss/)
+In support of open research with FAIR data, the RDM team developed a [research data platform](https://forschung.stadtgeschichtebasel.ch) to ensure open, long-term access to sources and research data regarding the history of Basel. The platform facilitates access to the data behind the publication, with metadata annotation following the [Manual for Creating Non-Discriminatory Metadata for Historical Sources and Research Data](https://maehr.github.io/diskriminierungsfreie-metadaten/) developed by Stadt.Geschichte.Basel. Long-term preservation is realised in cooperation with [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/).
 
 ### Plots
 
-This GitHub repository provides the source code used to create [all plots](/docs/plots.qmd) used in the project. In addition to the data already made available on the research data platform, the source code published here makes the figures even more customisable.
+This GitHub repository provides the source code used to create [all plots](/docs/plots.qmd) used in the project. In addition to the data already made available on the research data platform and via DaSCH, the source code published here makes the figures even more customisable.
 
 Following the steps below, users can build plots from the book series by themselves. The [workflow](/docs/workflow/index.qmd) produces the plots, as published, as `pdf` files in `CMYK` colour mode using the dimensions from the printed volumes. For technical reasons, plots and legends are written to separate PDF files. The plots are not shipped with the project's signature font family, but are generated with a generic system font. Users can easily customize the plots' dimensions, colours, labels, etc. by changing the parameters in the corresponding source code.
 
@@ -101,7 +101,7 @@ npm run format
 
 ## Usage
 
-These data are openly available to everyone and can be used for any research or educational purpose. For working with the generated plots and data in your own research, we recommend referring to the [DaSCH project](https://app.dasch.swiss/project/OVf9fHCnT5qRzQc0ZRW_TQ/data) for full metadata and production-ready files. If you use the code and data stored in this repository in your research, please cite as specified in [CITATION.cff](CITATION.cff). The following citation formats are also available through _Zenodo:_
+These data are openly available to everyone and can be used for any research or educational purpose. For working with the generated plots and data in your own research without having to alter the R code, we recommend referring to the [DaSCH project](https://ark.dasch.swiss/ark:/72163/1/0856) for full metadata and production-ready files. If you use the code and data stored in this repository in your research, please cite as specified in [CITATION.cff](CITATION.cff). The following citation formats are also available through _Zenodo:_
 
 ```bash
 # BibTeX

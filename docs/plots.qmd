@@ -23,7 +23,7 @@ listing:
 other-links:
   - text: DaSCH Project
     icon: archive
-    href: 'https://app.dasch.swiss/project/OVf9fHCnT5qRzQc0ZRW_TQ/data'
+    href: 'https://ark.dasch.swiss/ark:/72163/1/0856'
   - text: Research Data Platform
     icon: archive
     href: 'https://forschung.stadtgeschichtebasel.ch/'
@@ -47,7 +47,7 @@ library(here)
 
 Code and data for `{r} length(list.files(here("docs", "plots"),pattern='qmd'))` figures are available in this repository. Run `npm run list` to print an overview or take a look at the summary pages for each figure below.
 
-Refer to the [Stadt.Geschichte.Basel Open Research Data Platform](https://forschung.stadtgeschichtebasel.ch) for full figure metadata and production-ready `pdf` files of all plots.
+Refer to the [Stadt.Geschichte.Basel Open Research Data Platform](https://forschung.stadtgeschichtebasel.ch) or the [DaSCH project](https://ark.dasch.swiss/ark:/72163/1/0856) for full figure metadata and production-ready `pdf` files of all plots.
 
 The numerical data behind the plots is also available in the form of `csv` datasets. For `csv` files, full metadata is available in this repository in `json` format.
 
