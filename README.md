@@ -8,6 +8,7 @@ This repository contains code and data for creating plots used in the [Stadt.Ges
 [![Code license](https://img.shields.io/badge/Code-AGPL--3.0-orange)](LICENSE-AGPL.md)
 [![DOI](https://zenodo.org/badge/949870855.svg)](https://doi.org/10.5281/zenodo.24754082)
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/sgb-figures/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures)
+[![Latest release](https://img.shields.io/github/v/release/Stadt-Geschichte-Basel/sgb-figures?include_prereleases)](https://github.com/Stadt-Geschichte-Basel/sgb-figures/releases)
 
 ## Repository Structure
 
@@ -37,7 +38,7 @@ The (mostly numerical) data behind the plots, available in interactive tables on
 
 ## Installation
 
-Install Node.js, Quarto and R. Run the following commands in the root directory of the repository:
+Install Node.js, Quarto and R. The workflow has been tested with Node.js 24.15.0, Quarto 1.8.25, and R 4.4.3. Run the following commands in the root directory of the repository to set up dependencies:
 
 ```bash
 npm install
@@ -122,7 +123,7 @@ curl -iL https://zenodo.org/api/records/24754082
 
 ## Support
 
-This project is maintained by [@Stadt-Geschichte-Basel](https://github.com/stadt-geschichte-basel). The project ends on 31 December 2026. The repository receives no further support or updates after that date. Refer to [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+This project is maintained by [@Stadt-Geschichte-Basel](https://github.com/stadt-geschichte-basel). The project ended on 31 December 2026. The repository receives no further support or updates after that date. Refer to [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 | Type                                  | Platforms                                                                               |
 | ------------------------------------- | --------------------------------------------------------------------------------------- |
@@ -135,11 +136,11 @@ This project is maintained by [@Stadt-Geschichte-Basel](https://github.com/stadt
 
 ## Roadmap
 
-No changes are currently planned.
+No changes are planned. The project ended on 31 December 2026.
 
 ## Contributing
 
-The project ends on 31 December 2026. The repository receives no further support or updates after that date. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
+The project ended on 31 December 2026. The repository receives no further support or updates after that date. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
 
 ## Versioning
 
