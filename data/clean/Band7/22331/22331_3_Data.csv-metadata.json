@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "22331_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/BLIOYpBMT3O2BT9qEOgP2QT",
 	"dc:identifier": "m22331_3",
 	"dc:title": "Staatliche Ausgaben für Musik und Theater, 1913–1966",
 	"dc:isPartOf": {
@@ -35,8 +36,7 @@
 			"schema:name": "Moritz Twente",
 			"schema:identifier": {
 				"@id": "https://orcid.org/0009-0005-7187-9774"
-			},
-			"schema:email": "mtwente@protonmail.com"
+			}
 		}
 	],
 	"dc:date": "1913/1966",
@@ -51,10 +51,10 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-05-27T18:50:43+0200",
+		"@value": "2026-12-20T19:46:31+0100",
 		"@type": "xs:dateTime"
 	},
-	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Staatliche Ausgaben für Musik und Theater, 1913–1966. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb22331.html#m22331_3>, letzte Aktualisierung: 27.05.2026.",
+	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Staatliche Ausgaben für Musik und Theater, 1913–1966. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/BLIOYpBMT3O2BT9qEOgP2QT>, letzte Aktualisierung: 20.12.2026.",
 	"tableSchema": {
 		"columns": [
 			{

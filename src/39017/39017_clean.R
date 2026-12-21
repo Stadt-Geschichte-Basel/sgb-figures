@@ -40,7 +40,6 @@ meta39017 <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -48,5 +47,6 @@ meta39017 <- annotate(
   coverage = "Frühe Neuzeit",
   source = "Signori, Gabriela: Das Schuldbuch des Basler Kaufmanns Ludwig Kilchmann (gest. 1518), Stuttgart 2014. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m39017_1", "m39017_2")
+  relation = c("m39017_1", "m39017_2"),
+  ark_media_suffix = "7y9SjY30RrKAlYNXzTSyyQQ"
 )

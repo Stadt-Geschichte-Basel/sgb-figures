@@ -1,7 +1,7 @@
 ---
 title: "Regierungsrat in Basel-Stadt, 1960–2024"
 subtitle: Plot and Data Preview
-date-modified: 2026-05-27
+date-modified: 2026-12-20
 volume: "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 (Stadt.Geschichte.Basel 8)."
 vol_short: "Stadt.Geschichte.Basel 8"
 plotid: "abb80238_1"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/80238'
     text: abb80238 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/RMdEZNlySt6j4ho5D4BCQQo'
+    text: abb80238 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -206,6 +216,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -214,7 +225,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb80238 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb80238.html))",
+    "abb80238 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/RMdEZNlySt6j4ho5D4BCQQo) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb80238.html))",
     "Regierungsrat in Basel-Stadt, 1960–2024",
     "Die Basler Regierung war nach 1960 geprägt von relativ stabilen Verhältnissen. Bis zur Jahrtausendwende herrschte eine knappe bürgerliche Mehrheit, linke Parteien besetzten drei von sieben Sitzen. 2004 eroberten die Grünen einen Sitz der FDP, damit dominierte die rot-grüne Linke. Mit der Wahl von 2020 trat eine Pattsituation ein: Die Grünen verloren ihren Sitz an die GLP, die sowohl ökologische wie liberale Interessen vertritt.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -224,12 +235,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 ([Stadt.Geschichte.Basel 8](https://doi.org/10.21255/sgb-08-796384)).",
     "[data/clean/Band8/80238/80238_3_Data.csv](../../data/clean/Band8/80238/80238_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/r004TtqyS_ya_i8ZX0RbcQN](https://ark.dasch.swiss/ark:/72163/1/0856/r004TtqyS_ya_i8ZX0RbcQN)",
     "https://www.bs.ch/regierungsrat/alt-regierungsraete. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band8/80238/80238_3_Data.csv-metadata.json](../../data/clean/Band8/80238/80238_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Regierungsrat in Basel-Stadt, 1960–2024. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb80238.html#m80238_3>, letzte Aktualisierung: 27.05.2026.",
+    "Stadt.Geschichte.Basel: Regierungsrat in Basel-Stadt, 1960–2024. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/r004TtqyS_ya_i8ZX0RbcQN>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-05-27 17:24:00"
+    "2026-12-20 19:46:35"
   ),
   stringsAsFactors = FALSE
 )

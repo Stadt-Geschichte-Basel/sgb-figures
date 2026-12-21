@@ -19,7 +19,8 @@ library(stringr) # For string manipulation, like extracting patterns
 # This function generates a Quarto (.qmd) file that serves as a detailed information
 # page for a given plot. The page includes metadata, a preview of the plot,
 # and interactive tables of the underlying datasets.
-write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix = NULL, has_legend = TRUE) {
+write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix = NULL,
+                            has_legend = TRUE, ark_parent_suffix) {
   # Ensure csv_suffix is a vector to handle single or multiple dataset files.
   # This allows the function to process one or more data sources for a single plot.
   if (length(csv_suffix) == 1) {
@@ -42,11 +43,6 @@ write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix =
 
     metadata_file <- glue("{dataset_file}-metadata.json")
 
-    ## --- Create Markdown Link for Path to Dataset ---
-    # Generate a relative path for the dataset to use in the .qmd file.
-    data_rel_path <- fs::path_rel(dataset_file, start = here("docs", "plots"))
-    data_link <- glue("[{fs::path_rel(dataset_file, start = here())}](", data_rel_path, ")")
-
     ## --- Create Markdown Link for Path to JSON ---
     # Generate a relative path for the metadata file.
     meta_rel_path <- fs::path_rel(metadata_file, start = here("docs", "plots"))
@@ -56,9 +52,17 @@ write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix =
     # Read the JSON file and extract the schema information.
     meta <- fromJSON(metadata_file)
 
+    ## --- Create Markdown Link for Path to Dataset ---
+
+    # Generate a relative path for the dataset to use in the .qmd file, incl. ARK.
+    data_rel_path <- fs::path_rel(dataset_file, start = here("docs", "plots"))
+    data_link <- glue("[{fs::path_rel(dataset_file, start = here())}](", data_rel_path, ")")
+
+    ark_link <- glue("[{meta$ark}]({meta$ark})")
+
     # Extract specific metadata fields and create formatted links where applicable.
     fig_id <- meta$`dc:isPartOf`$object_id[[1]]
-    fig_link <- glue("{fig_id} ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/{fig_id}.html))")
+    fig_link <- glue("{fig_id} (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/{ark_parent_suffix}) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/{fig_id}.html))")
 
     publisher <- meta$`dc:publisher`[[1]]
     publisher_link <- glue("[{publisher}](https://www.wikidata.org/wiki/Q122442230)")
@@ -137,6 +141,7 @@ write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix =
       Coverage = meta$`dc:coverage`[[1]],
       "is Part of" = vol_text_link,
       Dataset = data_link,
+      "Persistent ID (Dataset)" = ark_link,
       "Source (Dataset)" = meta$`dc:source`[[1]],
       "Metadata (Dataset)" = meta_link,
       "Citation (Dataset)" = meta$`dc:bibliographicCitation`[[1]],
@@ -341,6 +346,16 @@ write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix =
     glue("  - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/{plot_id}'"),
     glue("    text: abb{plot_id} Source Code"),
     "    icon: github",
+    "  - href: 'https://doi.org/10.5281/zenodo.24754082'",
+    "    text: Repository on Zenodo",
+    "    icon: archive",
+    "  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'",
+    "    text: Software Heritage Archive",
+    "    icon: archive",
+    "other-links:",
+    glue("  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/{ark_parent_suffix}'"),
+    glue("    text: abb{plot_id} DaSCH Resource"),
+    "    icon: archive",
     "---",
     "",
     "```{r setup, include=FALSE}",

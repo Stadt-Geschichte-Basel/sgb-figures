@@ -47,7 +47,6 @@ meta24528 <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -55,5 +54,6 @@ meta24528 <- annotate(
   coverage = "Frühe Neuzeit",
   source = "Wetter, Oliver; Pfister, Christian: Spring–summer Temperatures Reconstructed for Northern Switzerland and Southwestern Germany from Winter Rye Harvest Dates, 1454–1970, in: Climate of the Past 7 (4), 2011, S. 1307–1326. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "In Copyright",
-  relation = c("m24528_1", "m24528_2")
+  relation = c("m24528_1", "m24528_2"),
+  ark_media_suffix = "=NbicaFXSxaT8FUw=PmezA9"
 )

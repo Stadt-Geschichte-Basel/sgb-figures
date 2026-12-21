@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "92492_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/tEPxtQtERLuXzMOtb_soVAW",
 	"dc:identifier": "m92492_3",
 	"dc:title": "Anteil der Konfessionen und Religionen an der Bevölkerung, 1860–1910",
 	"dc:isPartOf": {
@@ -35,8 +36,7 @@
 			"schema:name": "Moritz Twente",
 			"schema:identifier": {
 				"@id": "https://orcid.org/0009-0005-7187-9774"
-			},
-			"schema:email": "mtwente@protonmail.com"
+			}
 		}
 	],
 	"dc:date": "1860/1910",
@@ -51,10 +51,10 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-05-27T17:24:04+0200",
+		"@value": "2026-12-20T19:46:39+0100",
 		"@type": "xs:dateTime"
 	},
-	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Anteil der Konfessionen und Religionen an der Bevölkerung, 1860–1910. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb92492.html#m92492_3>, letzte Aktualisierung: 27.05.2026.",
+	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Anteil der Konfessionen und Religionen an der Bevölkerung, 1860–1910. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/tEPxtQtERLuXzMOtb_soVAW>, letzte Aktualisierung: 20.12.2026.",
 	"tableSchema": {
 		"columns": [
 			{

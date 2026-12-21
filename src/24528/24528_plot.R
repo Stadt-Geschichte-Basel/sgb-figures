@@ -68,11 +68,14 @@ plot24528 <- ggplot(data = data24528, aes(x = Jahr)) +
   geom_line(aes(y = 0, color = "black"), linewidth = 0.2805) +
 
   # Extra-Punkt für einzelnen Temperatur-Wert aus dem Jahr 1444
-  geom_point(aes(x = 1444, y = `Mittlere April-Juli-Temperatur`[1], color = "#777777"),
+  ggplot2::annotate(
+    "point",
+    x = 1444,
+    y = data24528$`Mittlere April-Juli-Temperatur`[1],
+    color = "#777777",
     shape = 20,
     size = 0.18,
-    alpha = 0.8,
-    show.legend = FALSE
+    alpha = 0.8
   ) +
   scale_x_continuous(
     limits = c(min(data24528$Jahr), max(data24528$Jahr)),
@@ -130,12 +133,14 @@ write_info_page(
   plot_obj = plot24528,
   plot_id = 24528,
   volume = 4,
-  csv_suffix = 3
+  csv_suffix = 3,
+  ark_parent_suffix = "x0nvt5R=QyuBQchEoGta0Ao"
 )
 
 # Export ---------------------
 
 export_plot(plot24528, 4, 140, 64, 50, 17,
   plot_suffix = 1,
-  legend_suffix = 2
+  legend_suffix = 2,
+  ark_parent_suffix = "x0nvt5R=QyuBQchEoGta0Ao"
 )

@@ -21,13 +21,22 @@ listing:
       title: "Figure Title"
       volume: "is Part of"
 other-links:
+  - text: DaSCH Project
+    icon: archive
+    href: 'https://ark.dasch.swiss/ark:/72163/1/0856'
   - text: Research Data Platform
     icon: archive
     href: 'https://forschung.stadtgeschichtebasel.ch/'
 code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/'
-    text: Source Code for Plots
+    text: Repository on GitHub
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: file-earmark-zip-fill
+  - href: 'https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
 ---
 
 ```{r setup}
@@ -38,7 +47,7 @@ library(here)
 
 Code and data for `{r} length(list.files(here("docs", "plots"),pattern='qmd'))` figures are available in this repository. Run `npm run list` to print an overview or take a look at the summary pages for each figure below.
 
-Refer to the [Stadt.Geschichte.Basel Open Research Data Platform](https://forschung.stadtgeschichtebasel.ch) for full figure metadata and production-ready `pdf` files of all plots.
+Refer to the [Stadt.Geschichte.Basel Open Research Data Platform](https://forschung.stadtgeschichtebasel.ch) or the [DaSCH project](https://ark.dasch.swiss/ark:/72163/1/0856) for full figure metadata and production-ready `pdf` files of all plots.
 
 The numerical data behind the plots is also available in the form of `csv` datasets. For `csv` files, full metadata is available in this repository in `json` format.
 

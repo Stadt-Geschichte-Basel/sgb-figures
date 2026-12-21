@@ -1,7 +1,7 @@
 ---
 title: "Bevölkerungsentwicklung des Kantons Basel-Stadt, 1870–1910"
 subtitle: Plot and Data Preview
-date-modified: 2026-05-27
+date-modified: 2026-12-20
 volume: "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 (Stadt.Geschichte.Basel 6)."
 vol_short: "Stadt.Geschichte.Basel 6"
 plotid: "abb92209"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/92209'
     text: abb92209 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/u1YFgO2XQ767HDq27zcCwAq'
+    text: abb92209 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -154,6 +164,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -162,7 +173,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb92209 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb92209.html))",
+    "abb92209 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/u1YFgO2XQ767HDq27zcCwAq) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb92209.html))",
     "Bevölkerungsentwicklung des Kantons Basel-Stadt, 1870–1910",
     "Dank der liberalen Einbürgerungspraxis stieg der Anteil der Menschen mit Basler Bürgerrecht von 1900 bis 1910 von rund 17 000 auf 45 000 Personen an. Der Anteil von Einwohner:innen mit ausländischer Staatsbürgerschaft lag um 1910 bei rund 38 Prozent.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -172,12 +183,13 @@ df <- data.frame(
     "19. Jahrhundert",
     "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 ([Stadt.Geschichte.Basel 6](https://doi.org/10.21255/sgb-06-810743)).",
     "[data/clean/Band6/92209/92209_3_Data.csv](../../data/clean/Band6/92209/92209_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/NhW6rhAOTheHE7JXK59yjAA](https://ark.dasch.swiss/ark:/72163/1/0856/NhW6rhAOTheHE7JXK59yjAA)",
     "Mitteilungen des Statistischen Amtes Basel-Stadt, Nr. 28, Basel 1924. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band6/92209/92209_3_Data.csv-metadata.json](../../data/clean/Band6/92209/92209_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Bevölkerungsentwicklung des Kantons Basel-Stadt, 1870–1910. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb92209.html#m92209_3>, letzte Aktualisierung: 27.05.2026.",
+    "Stadt.Geschichte.Basel: Bevölkerungsentwicklung des Kantons Basel-Stadt, 1870–1910. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/NhW6rhAOTheHE7JXK59yjAA>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-05-27 17:24:04"
+    "2026-12-20 19:46:38"
   ),
   stringsAsFactors = FALSE
 )

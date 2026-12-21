@@ -41,7 +41,6 @@ meta76999 <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -49,5 +48,6 @@ meta76999 <- annotate(
   coverage = "21. Jahrhundert",
   source = "https://reflekt.ch/recherchen/wem-gehoert-basel. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "CC BY-SA 4.0",
-  relation = c("m76999_1", "m76999_2")
+  relation = c("m76999_1", "m76999_2"),
+  ark_media_suffix = "=8NHtWtORO6T5hrgOqqypw9"
 )

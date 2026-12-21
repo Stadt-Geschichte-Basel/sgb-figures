@@ -45,7 +45,6 @@ meta26896 <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -53,5 +52,6 @@ meta26896 <- annotate(
   coverage = "20. Jahrhundert",
   source = "Banz, Marcel: Die deutschen und französischen Grenzgänger auf dem baselstädtischen Arbeitsmarkt, Basel 1964. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m26896_1", "m26896_2")
+  relation = c("m26896_1", "m26896_2"),
+  ark_media_suffix = "zLjQXfnaRXSiDD9Y=acDng="
 )

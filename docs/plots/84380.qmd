@@ -1,7 +1,7 @@
 ---
 title: "Eheschliessungen und Ehescheidungen in Basel-Stadt, 1960–2020"
 subtitle: Plot and Data Preview
-date-modified: 2026-05-27
+date-modified: 2026-12-20
 volume: "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 (Stadt.Geschichte.Basel 8)."
 vol_short: "Stadt.Geschichte.Basel 8"
 plotid: "abb84380"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/84380'
     text: abb84380 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/E2WB=p=OQ6GbsGxmv1HYUAn'
+    text: abb84380 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -147,6 +157,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -155,7 +166,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb84380 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb84380.html))",
+    "abb84380 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/E2WB=p=OQ6GbsGxmv1HYUAn) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb84380.html))",
     "Eheschliessungen und Ehescheidungen in Basel-Stadt, 1960–2020",
     "Zwischen 1965 und 1975 sank die Zahl der Eheschliessungen in Basel-Stadt um die Hälfte, von über 2000 auf rund 1000 pro Jahr. Gleichzeitig erhöhte sich die Scheidungsrate, die über dem nationalen Schnitt lag: 1960 siebzehn Prozent (Schweiz: elf Prozent), 1980 38 (Schweiz 31). Mit der Abschaffung des Konkubinatsverbots 1978 war die Ehe nicht mehr Voraussetzung für ein gemeinsames Zusammenleben, zudem waren Trennungen weniger stigmatisierend als früher.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -165,12 +176,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 ([Stadt.Geschichte.Basel 8](https://doi.org/10.21255/sgb-08-796384)).",
     "[data/clean/Band8/84380/84380_3_Data.csv](../../data/clean/Band8/84380/84380_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/BvPlc=_JRDOLBtuNGvJWWww](https://ark.dasch.swiss/ark:/72163/1/0856/BvPlc=_JRDOLBtuNGvJWWww)",
     "Statistisches Jahrbuch des Kantons Basel-Stadt 1960–2020. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band8/84380/84380_3_Data.csv-metadata.json](../../data/clean/Band8/84380/84380_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Eheschliessungen und Ehescheidungen in Basel-Stadt, 1960–2020. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb84380.html#m84380_3>, letzte Aktualisierung: 27.05.2026.",
+    "Stadt.Geschichte.Basel: Eheschliessungen und Ehescheidungen in Basel-Stadt, 1960–2020. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/BvPlc=_JRDOLBtuNGvJWWww>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-05-27 17:24:01"
+    "2026-12-20 19:46:36"
   ),
   stringsAsFactors = FALSE
 )

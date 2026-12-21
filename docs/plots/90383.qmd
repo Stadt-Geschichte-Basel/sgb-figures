@@ -1,7 +1,7 @@
 ---
 title: "Erwerbstätige nach sozialen Klassen im St. Alban und Klybeck"
 subtitle: Plot and Data Preview
-date-modified: 2026-05-27
+date-modified: 2026-12-20
 volume: "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 (Stadt.Geschichte.Basel 6)."
 vol_short: "Stadt.Geschichte.Basel 6"
 plotid: "abb90383"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/90383'
     text: abb90383 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/raslOr=nR1KUr0LNdAXNEAI'
+    text: abb90383 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -168,6 +178,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -176,7 +187,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb90383 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb90383.html))",
+    "abb90383 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/raslOr=nR1KUr0LNdAXNEAI) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb90383.html))",
     "Erwerbstätige nach sozialen Klassen im St. Alban und Klybeck",
     "Um die soziale Zusammensetzung der Wohnviertel zu bestimmen, teilte die Volkszählung von 1910 die Bevölkerung in «Erwerbstätige nach sozialen Klassen» ein. Während im Alban-Viertel die obersten drei sozialen Klassen mehr als ein Drittel ausmachten, waren es im Klybeck knapp ein Fünftel, dafür ungleich mehr gelernte und ungelernte Arbeiter. Obschon die Dienstboten im Alban-Viertel die Anzahl hoher Beamter und Leiter von Grossbetrieben deutlich übertrafen, wurden sie für die Charakterisierung der Stadtteile nicht miteinbezogen: Für die Prägung eines Stadtteils waren sie in den Augen der Statistiker keine relevante Grösse.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -186,12 +197,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 ([Stadt.Geschichte.Basel 6](https://doi.org/10.21255/sgb-06-810743)).",
     "[data/clean/Band6/90383/90383_3_Data.csv](../../data/clean/Band6/90383/90383_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/Rek5P=iMSdCKw81y4Pompg6](https://ark.dasch.swiss/ark:/72163/1/0856/Rek5P=iMSdCKw81y4Pompg6)",
     "Jenny, Oskar Hugo: Die Bevölkerung des Kantons Basel-Stadt. Am 1. Dezember 1910, Basel 1924 (Mitteilungen des Statistischen Amtes des Kantons Basel-Stadt Nr. 28, Ed. 1924), S. 156f. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band6/90383/90383_3_Data.csv-metadata.json](../../data/clean/Band6/90383/90383_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Erwerbstätige nach sozialen Klassen im St. Alban und Klybeck. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb90383.html#m90383_3>, letzte Aktualisierung: 27.05.2026.",
+    "Stadt.Geschichte.Basel: Erwerbstätige nach sozialen Klassen im St. Alban und Klybeck. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/Rek5P=iMSdCKw81y4Pompg6>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-05-27 17:24:02"
+    "2026-12-20 19:46:37"
   ),
   stringsAsFactors = FALSE
 )

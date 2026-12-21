@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "77089_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/6pMDkcmFRji=2sT6jBLieAu",
 	"dc:identifier": "m77089_3",
 	"dc:title": "Der Fahrzeugbestand in Basel-Stadt, 1920–2022",
 	"dc:isPartOf": {
@@ -43,15 +44,14 @@
 			"schema:name": "Moritz Twente",
 			"schema:identifier": {
 				"@id": "https://orcid.org/0009-0005-7187-9774"
-			},
-			"schema:email": "mtwente@protonmail.com"
+			}
 		}
 	],
 	"dc:date": "1920/2022",
 	"dc:coverage": "20. Jahrhundert",
 	"dc:type": "Dataset",
 	"dc:format": "text/csv",
-	"dc:source": "https://statistik.bs.ch/apps/jahrbuch; https://statistik.bs.ch/files/webtabellen/t11-1-01.xlsx. Bearbeitung: Nico Görlich / Moritz Twente",
+	"dc:source": "Statistisches Jahrbuch des Kantons Basel-Stadt 1920--2022; Statistisches Amt des Kantons Basel-Stadt: Fahrzeugbestand seit 1950 (T11.1.01), https://statistik.bs.ch/files/webtabellen/t11-1-01.xlsx. Bearbeitung: Nico Görlich / Moritz Twente",
 	"dc:language": "de",
 	"dc:relation": ["m77089_1", "m77089_2"],
 	"dc:rights": "Public Domain Mark",
@@ -59,10 +59,10 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-05-27T17:23:59+0200",
+		"@value": "2026-12-20T19:46:34+0100",
 		"@type": "xs:dateTime"
 	},
-	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Der Fahrzeugbestand in Basel-Stadt, 1920–2022. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb77089.html#m77089_3>, letzte Aktualisierung: 27.05.2026.",
+	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Der Fahrzeugbestand in Basel-Stadt, 1920–2022. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/6pMDkcmFRji=2sT6jBLieAu>, letzte Aktualisierung: 20.12.2026.",
 	"tableSchema": {
 		"columns": [
 			{

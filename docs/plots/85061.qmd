@@ -1,7 +1,7 @@
 ---
 title: "Leerstandsquote, 1960–2020"
 subtitle: Plot and Data Preview
-date-modified: 2026-05-27
+date-modified: 2026-12-20
 volume: "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 (Stadt.Geschichte.Basel 8)."
 vol_short: "Stadt.Geschichte.Basel 8"
 plotid: "abb85061"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/85061'
     text: abb85061 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/SITWQOImRpigl=2KqKej1AE'
+    text: abb85061 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -148,6 +158,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -156,7 +167,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb85061 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb85061.html))",
+    "abb85061 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/SITWQOImRpigl=2KqKej1AE) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb85061.html))",
     "Leerstandsquote, 1960–2020",
     "Insbesondere in der Hochkonjunktur der 1960er-Jahre, als die Zahl der Einwohnerinnen und Einwohner stark wuchs, war die Wohnungsnot gross. In den 1970er-Jahren entspannte sich die Situation auf dem Wohnungsmarkt. In den 2010er-Jahren machte sich die wachsende Wohnbevölkerung erneut anhand der wenigen freien Wohnungen bemerkbar.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -166,12 +177,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 ([Stadt.Geschichte.Basel 8](https://doi.org/10.21255/sgb-08-796384)).",
     "[data/clean/Band8/85061/85061_3_Data.csv](../../data/clean/Band8/85061/85061_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/iAh05LqPS3Snedv=ZLSG3Q5](https://ark.dasch.swiss/ark:/72163/1/0856/iAh05LqPS3Snedv=ZLSG3Q5)",
     "Statistisches Amt Kanton Basel-Stadt. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band8/85061/85061_3_Data.csv-metadata.json](../../data/clean/Band8/85061/85061_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Leerstandsquote, 1960–2020. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb85061.html#m85061_3>, letzte Aktualisierung: 27.05.2026.",
+    "Stadt.Geschichte.Basel: Leerstandsquote, 1960–2020. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/iAh05LqPS3Snedv=ZLSG3Q5>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-05-27 17:24:01"
+    "2026-12-20 19:46:36"
   ),
   stringsAsFactors = FALSE
 )

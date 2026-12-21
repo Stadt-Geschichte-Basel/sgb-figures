@@ -47,7 +47,6 @@ meta80238a <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -55,5 +54,6 @@ meta80238a <- annotate(
   coverage = "20. Jahrhundert",
   source = "https://www.bs.ch/regierungsrat/alt-regierungsraete. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m80238_1", "m80238_2")
+  relation = c("m80238_1", "m80238_2"),
+  ark_media_suffix = "r004TtqyS_ya_i8ZX0RbcQN"
 )

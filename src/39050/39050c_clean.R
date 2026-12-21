@@ -42,7 +42,6 @@ meta39050c <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -50,5 +49,6 @@ meta39050c <- annotate(
   coverage = "Mittelalter",
   source = "Harms, Bernhard: Die Münz- und Geldpolitik der Stadt Basel im Mittelalter, Tübingen 1907, S. 640–672. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m39050_6", "m39050_9")
+  relation = c("m39050_6", "m39050_9"),
+  ark_media_suffix = "c4cjqmRgTg2AFjWjUYsHZQs"
 )

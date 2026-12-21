@@ -23,8 +23,5 @@ contributes:
 
       # Resources
       resources:
-        - assets/fonts/EuclidCircularB-Medium-WebS.woff2
-        - assets/fonts/EuclidCircularB-Regular-WebS.woff2
-        - assets/fonts/EuclidCircularB-Semibold-WebS.woff2
         - assets/img/logo.svg
         - favicon.png

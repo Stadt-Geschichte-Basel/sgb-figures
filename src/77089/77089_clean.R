@@ -42,13 +42,13 @@ meta77089 <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
   date = "1920/2022",
   coverage = "20. Jahrhundert",
-  source = "https://statistik.bs.ch/apps/jahrbuch; https://statistik.bs.ch/files/webtabellen/t11-1-01.xlsx. Bearbeitung: Nico Görlich / Moritz Twente",
+  source = "Statistisches Jahrbuch des Kantons Basel-Stadt 1920--2022; Statistisches Amt des Kantons Basel-Stadt: Fahrzeugbestand seit 1950 (T11.1.01), https://statistik.bs.ch/files/webtabellen/t11-1-01.xlsx. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m77089_1", "m77089_2")
+  relation = c("m77089_1", "m77089_2"),
+  ark_media_suffix = "6pMDkcmFRji=2sT6jBLieAu"
 )

@@ -1,7 +1,7 @@
 ---
 title: "Der Fahrzeugbestand in Basel-Stadt, 1920–2022"
 subtitle: Plot and Data Preview
-date-modified: 2026-05-27
+date-modified: 2026-12-20
 volume: "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 (Stadt.Geschichte.Basel 8)."
 vol_short: "Stadt.Geschichte.Basel 8"
 plotid: "abb77089"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/77089'
     text: abb77089 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/6Fav6NnLTAO6J3kaYtVyJgl'
+    text: abb77089 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -166,6 +176,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -174,7 +185,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb77089 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb77089.html))",
+    "abb77089 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/6Fav6NnLTAO6J3kaYtVyJgl) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb77089.html))",
     "Der Fahrzeugbestand in Basel-Stadt, 1920–2022",
     "Die Motorisierung der Gesellschaft machte sich in den 1960er-Jahren eindrücklich bemerkbar: Der Bestand an Autos nahm in Basel massiv zu, während immer weniger Fahrräder im Einsatz waren. Mitte der 1970er-Jahre wuchs der Bestand an Fahrrädern wieder, ab 1990 wurde er nicht mehr erhoben. Anhaltende Popularität hatte das Auto: Der vermeintliche Einbruch um 1980 geht auf eine neue Zählweise zurück. Hinweis: Die Zahlen entsprechen dem Bestand der Motorfahrzeugkontrolle des Kantons Basel-Stadt. Daten aus dem Statistischen Jahrbuch der Schweiz unterscheiden sich jeweils leicht von den Daten im StAJB BS (vermutlich weil jeweils Bestand 'Ende September 19xx').",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -184,12 +195,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Lengwiler, Martin (Hg.): Auf dem Weg ins Jetzt. Seit 1960. Basel 2025 ([Stadt.Geschichte.Basel 8](https://doi.org/10.21255/sgb-08-796384)).",
     "[data/clean/Band8/77089/77089_3_Data.csv](../../data/clean/Band8/77089/77089_3_Data.csv)",
-    "https://statistik.bs.ch/apps/jahrbuch; https://statistik.bs.ch/files/webtabellen/t11-1-01.xlsx. Bearbeitung: Nico Görlich / Moritz Twente",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/6pMDkcmFRji=2sT6jBLieAu](https://ark.dasch.swiss/ark:/72163/1/0856/6pMDkcmFRji=2sT6jBLieAu)",
+    "Statistisches Jahrbuch des Kantons Basel-Stadt 1920--2022; Statistisches Amt des Kantons Basel-Stadt: Fahrzeugbestand seit 1950 (T11.1.01), https://statistik.bs.ch/files/webtabellen/t11-1-01.xlsx. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band8/77089/77089_3_Data.csv-metadata.json](../../data/clean/Band8/77089/77089_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Der Fahrzeugbestand in Basel-Stadt, 1920–2022. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb77089.html#m77089_3>, letzte Aktualisierung: 27.05.2026.",
+    "Stadt.Geschichte.Basel: Der Fahrzeugbestand in Basel-Stadt, 1920–2022. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/6pMDkcmFRji=2sT6jBLieAu>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-05-27 17:23:59"
+    "2026-12-20 19:46:34"
   ),
   stringsAsFactors = FALSE
 )

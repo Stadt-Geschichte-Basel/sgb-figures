@@ -44,7 +44,6 @@ meta80238c <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -52,5 +51,6 @@ meta80238c <- annotate(
   coverage = "20. Jahrhundert",
   source = "Kanton Basel-Stadt: nationale und kantonale Wahlen seit 1919, Bundesamt für Statistik, je-d-17.02.01_12BS, online: https://www.bfs.admin.ch/bfs/de/home/statistiken/kataloge-datenbanken/tabellen.assetdetail.14836245.html. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m80238_7", "m80238_8")
+  relation = c("m80238_7", "m80238_8"),
+  ark_media_suffix = "_zUz00phShyTQKhp=vqkdg0"
 )

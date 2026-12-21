@@ -61,7 +61,6 @@ meta91310 <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -69,5 +68,6 @@ meta91310 <- annotate(
   coverage = "19. Jahrhundert",
   source = "Liste der Mitglieder des basel-städtischen Regierungsrates seit 1875. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m91310_1", "m91310_2")
+  relation = c("m91310_1", "m91310_2"),
+  ark_media_suffix = "XaV2Lr0TQPmDT0uLMOdhjA="
 )

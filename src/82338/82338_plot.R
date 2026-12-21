@@ -85,12 +85,14 @@ write_info_page(
   plot_obj = plot82338,
   plot_id = 82338,
   volume = 8,
-  csv_suffix = 3
+  csv_suffix = 3,
+  ark_parent_suffix = "QQnAieuWSDyV6uti0kcZfAv"
 )
 
 # Export ---------------------
 
 export_plot(plot82338, 8, 120, 63, 34, 18,
   plot_suffix = 1,
-  legend_suffix = 2
+  legend_suffix = 2,
+  ark_parent_suffix = "QQnAieuWSDyV6uti0kcZfAv"
 )

@@ -1,7 +1,7 @@
 ---
 title: "Bevölkerungsentwicklung in den Kantonen Basel-Stadt und Glarus, 1850 und 1910"
 subtitle: Plot and Data Preview
-date-modified: 2026-05-27
+date-modified: 2026-12-20
 volume: "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 (Stadt.Geschichte.Basel 6)."
 vol_short: "Stadt.Geschichte.Basel 6"
 plotid: "abb92237"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/92237'
     text: abb92237 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/2SV941zvQ7ePhPOqHfi5vgv'
+    text: abb92237 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -147,6 +157,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -155,7 +166,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb92237 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb92237.html))",
+    "abb92237 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/2SV941zvQ7ePhPOqHfi5vgv) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb92237.html))",
     "Bevölkerungsentwicklung in den Kantonen Basel-Stadt und Glarus, 1850 und 1910",
     "Der Vergleich zwischen Basel-Stadt und Glarus veranschaulicht den sozialen Strukturwandel innerhalb der Schweiz. Um 1850 hatten beide Kantone rund 30 000 Einwohnerinnen und Einwohner. Bis 1910 wuchs die Bevölkerung von Glarus auf etwas über 33 000 Menschen an, während sich die Bevölkerung des Kantons Basel-Stadt auf über 135 000 vervielfachte.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -165,12 +176,13 @@ df <- data.frame(
     "19. Jahrhundert",
     "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 ([Stadt.Geschichte.Basel 6](https://doi.org/10.21255/sgb-06-810743)).",
     "[data/clean/Band6/92237/92237_3_Data.csv](../../data/clean/Band6/92237/92237_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/ytVjDDQOQKyD4NwfBSEi_AI](https://ark.dasch.swiss/ark:/72163/1/0856/ytVjDDQOQKyD4NwfBSEi_AI)",
     "Bickel, Wilhelm: Bevölkerungsgeschichte und Bevölkerungspolitik der Schweiz seit dem Ausgang des Mittelalters, Zürich 1947, S. 135. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band6/92237/92237_3_Data.csv-metadata.json](../../data/clean/Band6/92237/92237_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Bevölkerungsentwicklung in den Kantonen Basel-Stadt und Glarus, 1850 und 1910. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb92237.html#m92237_3>, letzte Aktualisierung: 27.05.2026.",
+    "Stadt.Geschichte.Basel: Bevölkerungsentwicklung in den Kantonen Basel-Stadt und Glarus, 1850 und 1910. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/ytVjDDQOQKyD4NwfBSEi_AI>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-05-27 17:24:04"
+    "2026-12-20 19:46:39"
   ),
   stringsAsFactors = FALSE
 )

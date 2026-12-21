@@ -1,7 +1,7 @@
 ---
 title: "Exporte in die wichtigsten Zielländer, 1900"
 subtitle: Plot and Data Preview
-date-modified: 2026-05-27
+date-modified: 2026-12-20
 volume: "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 (Stadt.Geschichte.Basel 6)."
 vol_short: "Stadt.Geschichte.Basel 6"
 plotid: "abb90894"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/90894'
     text: abb90894 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/U7kIpPqrSbaB46YqP_GpcAI'
+    text: abb90894 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -189,6 +199,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -197,7 +208,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb90894 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb90894.html))",
+    "abb90894 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/U7kIpPqrSbaB46YqP_GpcAI) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb90894.html))",
     "Exporte in die wichtigsten Zielländer, 1900",
     "Die Seidenbandindustrie exportierte im Jahr 1900 Waren im Wert von 31 Millionen Franken. Rund 87 Prozent gingen in die drei wichtigsten Zielländer, so wie auch im Fall des aus Seidenabfällen hergestellten Schappegarns. Die Exporte der Farbenindustrie verweisen bereits auf den Aufstieg der chemischen Industrie. Sie betrugen zwar mit 15 Millionen Franken weniger als die Hälfte des mit Seidenbändern erzielten Exports. Dafür streuten sich die Abnehmerländer breiter. Nur 55 Prozent gingen in die drei wichtigsten Märkte.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -207,12 +218,13 @@ df <- data.frame(
     "19. Jahrhundert",
     "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 ([Stadt.Geschichte.Basel 6](https://doi.org/10.21255/sgb-06-810743)).",
     "[data/clean/Band6/90894/90894_3_Data.csv](../../data/clean/Band6/90894/90894_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/o2jmZQ1eT3a9GPyO=C4SRgl](https://ark.dasch.swiss/ark:/72163/1/0856/o2jmZQ1eT3a9GPyO=C4SRgl)",
     "Jahresbericht Basler Handelskammer 1901, S. 10. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band6/90894/90894_3_Data.csv-metadata.json](../../data/clean/Band6/90894/90894_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Exporte in die wichtigsten Zielländer, 1900. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb90894.html#m90894_3>, letzte Aktualisierung: 27.05.2026.",
+    "Stadt.Geschichte.Basel: Exporte in die wichtigsten Zielländer, 1900. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/o2jmZQ1eT3a9GPyO=C4SRgl>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-05-27 17:24:03"
+    "2026-12-20 19:46:38"
   ),
   stringsAsFactors = FALSE
 )

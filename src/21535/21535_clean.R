@@ -44,7 +44,6 @@ meta21535 <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -52,5 +51,6 @@ meta21535 <- annotate(
   coverage = "20. Jahrhundert",
   source = "Statistisches Jahrbuch des Kantons Basel-Stadt 1966, S. 32. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m21535_1", "m21535_2")
+  relation = c("m21535_1", "m21535_2"),
+  ark_media_suffix = "6sR9D=__TgaXeEaeKiC9=gM"
 )

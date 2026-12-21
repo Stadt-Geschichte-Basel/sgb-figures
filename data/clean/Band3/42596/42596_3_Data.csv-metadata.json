@@ -6,6 +6,7 @@
 		}
 	],
 	"url": "42596_3_Data.csv",
+	"ark": "https://ark.dasch.swiss/ark:/72163/1/0856/5xRemAk8RiqXo6rq1iMCVw2",
 	"dc:identifier": "m42596_3",
 	"dc:title": "Rheinhochwasser bei Basel-Schifflände, 1300–2021",
 	"dc:isPartOf": {
@@ -46,8 +47,7 @@
 			"schema:name": "Moritz Twente",
 			"schema:identifier": {
 				"@id": "https://orcid.org/0009-0005-7187-9774"
-			},
-			"schema:email": "mtwente@protonmail.com"
+			}
 		}
 	],
 	"dc:date": "1300/2021",
@@ -62,10 +62,10 @@
 		"@id": "https://creativecommons.org/public-domain/pdm/"
 	},
 	"dc:modified": {
-		"@value": "2026-11-28T21:20:03+0100",
+		"@value": "2026-12-20T19:46:34+0100",
 		"@type": "xs:dateTime"
 	},
-	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Rheinhochwasser bei Basel-Schifflände, 1300–2021. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb42596.html#m42596_3>, letzte Aktualisierung: 28.11.2026.",
+	"dc:bibliographicCitation": "Stadt.Geschichte.Basel: Rheinhochwasser bei Basel-Schifflände, 1300–2021. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/5xRemAk8RiqXo6rq1iMCVw2>, letzte Aktualisierung: 20.12.2026.",
 	"tableSchema": {
 		"columns": [
 			{

@@ -49,7 +49,6 @@ meta86088 <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -57,5 +56,6 @@ meta86088 <- annotate(
   coverage = "20. Jahrhundert",
   source = "Statistisches Amt des Kantons Basel-Stadt. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m86088_1", "m86088_2")
+  relation = c("m86088_1", "m86088_2"),
+  ark_media_suffix = "0s1FubvyRomE7qpXfQumYge"
 )

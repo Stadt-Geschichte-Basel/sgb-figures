@@ -10,13 +10,9 @@ type: software
 authors:
   - given-names: Moritz
     family-names: Twente
-    email: mtwente@protonmail.com
     affiliation: University of Basel
     orcid: 'https://orcid.org/0009-0005-7187-9774'
-#identifiers:
-#  - type: doi
-#    value: 10.5281/zenodo.FIXME
-#    description: FIXME
+doi: 10.5281/zenodo.24754082
 repository-code: 'https://github.com/stadt-geschichte-basel/sgb-figures'
 url: 'https://dokumentation.stadtgeschichtebasel.ch/sgb-figures'
 repository: 'https://forschung.stadtgeschichtebasel.ch'
@@ -30,4 +26,6 @@ keywords:
   - urban history
   - research data
   - data visualisation
-license: AGPL-3.0-or-later
+license: AGPL-3.0-only
+version: 1.0.0
+date-released: 2026-12-21

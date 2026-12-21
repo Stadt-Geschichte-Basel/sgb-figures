@@ -79,7 +79,7 @@ plot88300a <- ggplot(data88300a, aes(
     plot.title = element_text(
       size = 6.5,
       color = "black",
-      margin = unit(c(2.2, 0, 4, 0), "pt"),
+      margin = margin(2.2, 0, 4, 0, unit = "pt"),
       hjust = 0
     ),
     legend.position = "none"
@@ -135,10 +135,12 @@ write_info_page(
   plot_id = 88300,
   volume = 8,
   csv_suffix = c(2, 3),
+  ark_parent_suffix = "dBfiSncOQLOL_PcryVXTlw_"
 )
 
 # Export ---------------------
 
 export_plot(plot88300, 8, 120, 88,
-  plot_suffix = 1
+  plot_suffix = 1,
+  ark_parent_suffix = "dBfiSncOQLOL_PcryVXTlw_"
 )

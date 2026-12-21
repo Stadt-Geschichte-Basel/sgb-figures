@@ -46,7 +46,6 @@ meta90894 <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -54,5 +53,6 @@ meta90894 <- annotate(
   coverage = "19. Jahrhundert",
   source = "Jahresbericht Basler Handelskammer 1901, S. 10. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m90894_1", "m90894_2")
+  relation = c("m90894_1", "m90894_2"),
+  ark_media_suffix = "o2jmZQ1eT3a9GPyO=C4SRgl"
 )

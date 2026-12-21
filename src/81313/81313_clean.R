@@ -51,7 +51,6 @@ meta81313 <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -59,5 +58,6 @@ meta81313 <- annotate(
   coverage = "20. Jahrhundert",
   source = "https://statistik.bs.ch/apps/jahrbuch. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m81313_1", "m81313_2")
+  relation = c("m81313_1", "m81313_2"),
+  ark_media_suffix = "cTjaoKJIS2yDCcWc8hLyUgF"
 )

@@ -37,7 +37,6 @@ meta92237 <- annotate(
     ),
     list(
       name = "Moritz Twente",
-      email = "mtwente@protonmail.com",
       orcid = "0009-0005-7187-9774"
     )
   ),
@@ -45,5 +44,6 @@ meta92237 <- annotate(
   coverage = "19. Jahrhundert",
   source = "Bickel, Wilhelm: Bevölkerungsgeschichte und Bevölkerungspolitik der Schweiz seit dem Ausgang des Mittelalters, Zürich 1947, S. 135. Bearbeitung: Nico Görlich / Moritz Twente",
   rights = "Public Domain Mark",
-  relation = c("m92237_1", "m92237_2")
+  relation = c("m92237_1", "m92237_2"),
+  ark_media_suffix = "ytVjDDQOQKyD4NwfBSEi_AI"
 )

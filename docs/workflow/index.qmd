@@ -5,7 +5,6 @@ lang: en
 format: sgb-theme-html
 author:
   - name: Moritz Twente
-    email: mtwente@protonmail.com
     orcid: 0009-0005-7187-9774
     affiliation: Universität Basel
 date-modified: last-modified
@@ -147,6 +146,8 @@ All plots are produced using [R](https://www.r-project.org/). In addition to [gg
 
 Code, data and documentation are checked into [version control](https://book.the-turing-way.org/reproducible-research/vcs/) and stored in a [GitHub](https://github.com) repository. Code formatting and linting is done via [prettier](https://prettier.io/) [@longPrettierOpinionatedCode2025] resp. [styler](https://styler.r-lib.org/) [@mullerStylerNonInvasivePretty2024] and [lintr](https://lintr.r-lib.org/) [@hesterLintrLinterCode2025] for R code. The R environment including all necessary packages can be restored with the `renv.lock` file[^1]. The documentation is rendered with [Quarto](https://quarto.org) [@allaireQuarto2022] and hosted on [GitHub Pages](https://pages.github.com).
 
+This repository -- including raw data, processed `csv` data, `csv` metadata, source code, and documentation -- is archived [on Zenodo](https://doi.org/10.5281/zenodo.24754082) as well as with the [Software Heritage Archive](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures). The processed `csv` datasets and the resulting figures (as `pdf` files) are additionally archived at [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856) alongside the other project research data.
+
 [^1]: Run `npm run setup` for a shortcut that will install R dependencies.
 
 ### Data Processing
@@ -202,7 +203,7 @@ style exportlegend fill:#ffe880
 style infopage fill:#fff3e0
 ```
 
-In addition to the plot itself, the `01313_plot.R` script builds a separate `qmd` file in `docs/plots/`. This page is rendered when deploying the sgb-figures repository to GitHub Pages and provides previews of plot and data. The Quarto file contains a preview rendering of the figure itself, a table displaying the dataset used for creating the plot, as well as selected metadata on the dataset parsed from the `json` file. Metadata describing the plot (media object) itself is only available on the [Research Data Platform](https://forschung.stadtgeschichtebasel.ch).
+In addition to the plot itself, the `01313_plot.R` script builds a separate `qmd` file in `docs/plots/`. This page is rendered when deploying the sgb-figures repository to GitHub Pages and provides previews of plot and data. The Quarto file contains a preview rendering of the figure itself, a table displaying the dataset used for creating the plot, as well as selected metadata on the dataset parsed from the `json` file. Metadata describing the plot (media object) itself is only available on the [Research Data Platform](https://forschung.stadtgeschichtebasel.ch) and archived at [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856).
 
 Users can take advantage of a range of [npm scripts](https://docs.npmjs.com/cli/v8/using-npm/scripts), making it easier to build the plots directly from the command line. Running `npm run list` will print an overview of all available plots with a corresponding media ID. Using this ID, the plot, metadata and `qmd` files can be generated using `npm run plot <ID>`. A full list of all available npm scripts is available in the [README](/index.qmd#build).
 
@@ -242,14 +243,14 @@ classDiagram
     class metadata {
         id &lpar;01313_3_Data.csv-metadata&rpar;
         url &lpar;01313_3_Data.csv&rpar;
-        [columns] &lpar;title, datatype, description&rpar;
+        ark
         media_id &lpar;m01313_3&rpar;
-        [isPartOf]
         title
+        [isPartOf]
         description
         [creator] &lpar;incl. ORCID&rpar;
-        [contributor] &lpar;incl. ORCID&rpar;
         publisher
+        [contributor] &lpar;incl. ORCID&rpar;
         date &lpar;EDTF&rpar;
         coverage
         type
@@ -261,6 +262,7 @@ classDiagram
         license
         modified &lpar;ISO 8601&rpar;
         bibliographicCitation
+        [columns] &lpar;title, datatype, description&rpar;
     }
 
 %%| no label for namespaces, see https://github.com/mermaid-js/mermaid-live-editor/issues/1452
@@ -283,6 +285,8 @@ classDiagram
             [relation] &lpar;internal links, further information&rpar;
             rights
             license
+            ark
+            ark_version
         }
 
     class metadata2 {
@@ -292,6 +296,9 @@ classDiagram
         temporal
         language &lpar;ISO 639-1 code&rpar;
         [isPartOf;isPartOf] &lpar;Data DOIs&rpar;
+        ark
+        ark_version
+        iiif_manifest
     }
     }
 

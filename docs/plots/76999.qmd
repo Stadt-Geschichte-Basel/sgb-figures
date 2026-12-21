@@ -1,7 +1,7 @@
 ---
 title: "Privatbesitz an Boden und Wohnraum in Basel, 2021"
 subtitle: Plot and Data Preview
-date-modified: 2026-11-28
+date-modified: 2026-12-20
 volume: "Baur, Esther; Gafner, Lina (Hg.): Stadträume. Offen und begrenzt, gestaltet und umkämpft. Basel 2025 (Stadt.Geschichte.Basel 9)."
 vol_short: "Stadt.Geschichte.Basel 9"
 plotid: "abb76999"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/76999'
     text: abb76999 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/vyRoCHkyTCif2cdzW4fW1wE'
+    text: abb76999 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -137,6 +147,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -145,7 +156,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb76999 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb76999.html))",
+    "abb76999 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/vyRoCHkyTCif2cdzW4fW1wE) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb76999.html))",
     "Privatbesitz an Boden und Wohnraum in Basel, 2021",
     "Wem gehört Basel heute? Die Darstellung zeigt die grössten Privatplayer auf dem baselstädtischen Boden- und Wohnungsmarkt. Nach einer Recherche von reflect.ch und Bajour aus dem Jahr 2021 gehört rund ein Drittel aller Wohnungen in Basel-Stadt mittlerweile institutionellen, renditeorientierten Unternehmen. Dem Staat gehörten 2016 etwa 24 Prozent der bebaubaren Kantonsfläche (Berechnung der Initiant:innen der kantonalen ‹Neuen Bodeninitiative› von 2016).",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -155,12 +166,13 @@ df <- data.frame(
     "21. Jahrhundert",
     "Baur, Esther; Gafner, Lina (Hg.): Stadträume. Offen und begrenzt, gestaltet und umkämpft. Basel 2025 ([Stadt.Geschichte.Basel 9](https://doi.org/10.21255/sgb-09-486500)).",
     "[data/clean/Band9/76999/76999_3_Data.csv](../../data/clean/Band9/76999/76999_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/=8NHtWtORO6T5hrgOqqypw9](https://ark.dasch.swiss/ark:/72163/1/0856/=8NHtWtORO6T5hrgOqqypw9)",
     "https://reflekt.ch/recherchen/wem-gehoert-basel. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band9/76999/76999_3_Data.csv-metadata.json](../../data/clean/Band9/76999/76999_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Privatbesitz an Boden und Wohnraum in Basel, 2021. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb76999.html#m76999_3>, letzte Aktualisierung: 28.11.2026.",
+    "Stadt.Geschichte.Basel: Privatbesitz an Boden und Wohnraum in Basel, 2021. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/=8NHtWtORO6T5hrgOqqypw9>, letzte Aktualisierung: 20.12.2026.",
     "CC BY-SA 4.0",
     "[https://creativecommons.org/licenses/by-sa/4.0/](https://creativecommons.org/licenses/by-sa/4.0/)",
-    "2026-11-28 20:42:59"
+    "2026-12-20 19:46:34"
   ),
   stringsAsFactors = FALSE
 )

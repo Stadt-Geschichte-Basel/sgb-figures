@@ -1,7 +1,7 @@
 ---
 title: "Beschäftigte nach Wirtschaftszweigen im Kanton Basel-Stadt, 1929–1965"
 subtitle: Plot and Data Preview
-date-modified: 2026-05-27
+date-modified: 2026-12-20
 volume: "Arni, Caroline (Hg.): Stadt an der Grenze in einer Zeit der Gefährdung. 1912–1966. Basel 2024 (Stadt.Geschichte.Basel 7)."
 vol_short: "Stadt.Geschichte.Basel 7"
 plotid: "abb26060"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/26060'
     text: abb26060 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/jsIdOoLVQn=gbONEAThzlwO'
+    text: abb26060 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -174,6 +184,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -182,7 +193,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb26060 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb26060.html))",
+    "abb26060 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/jsIdOoLVQn=gbONEAThzlwO) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb26060.html))",
     "Beschäftigte nach Wirtschaftszweigen im Kanton Basel-Stadt, 1929–1965",
     "Zehn Jahre sollte der Abstand zwischen den einzelnen Zählungen betragen, was die beiden Weltkriege jedoch verhinderten. Trotz beträchtlicher zeitlicher Abstände untersuchten die Statistiker die erhobenen Daten auf Kontinuitäten und Veränderungen. Bei der Zusammenstellung der vier Zählungen von 1965 fällt auf, dass 1939 – als Folge der Wirtschaftskrise der 1930er Jahre – die Zahl der Beschäftigten tiefer ist als 1929, obschon im selben Zeitraum der Kanton einen Bevölkerungszuwachs erfuhr. Von einer deutlichen Zunahme der Beschäftigten während der Hochkonjunktur hingegen zeugen die Daten von 1955 und 1965. Die Zahl der Beschäftigten in «Bergbau, Steinbrüche, Gruben» ist dermassen klein (zwischen 25 und 10), dass sie in der Grafik nicht erscheint.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -192,12 +203,13 @@ df <- data.frame(
     "20. Jahrhundert",
     "Arni, Caroline (Hg.): Stadt an der Grenze in einer Zeit der Gefährdung. 1912–1966. Basel 2024 ([Stadt.Geschichte.Basel 7](https://doi.org/10.21255/sgb-07-663402)).",
     "[data/clean/Band7/26060/26060_3_Data.csv](../../data/clean/Band7/26060/26060_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/bzHH3QfSQGiHxp=0kE0yPAM](https://ark.dasch.swiss/ark:/72163/1/0856/bzHH3QfSQGiHxp=0kE0yPAM)",
     "Böhner, Martin: Die Eidgenössische Betriebszählung 1965 aus baslerischer Sicht, Basel 1968, S. 66f. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band7/26060/26060_3_Data.csv-metadata.json](../../data/clean/Band7/26060/26060_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Beschäftigte nach Wirtschaftszweigen im Kanton Basel-Stadt, 1929–1965. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb26060.html#m26060_3>, letzte Aktualisierung: 27.05.2026.",
+    "Stadt.Geschichte.Basel: Beschäftigte nach Wirtschaftszweigen im Kanton Basel-Stadt, 1929–1965. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/bzHH3QfSQGiHxp=0kE0yPAM>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-05-27 17:23:57"
+    "2026-12-20 19:46:32"
   ),
   stringsAsFactors = FALSE
 )

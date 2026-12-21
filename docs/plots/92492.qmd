@@ -1,7 +1,7 @@
 ---
 title: "Anteil der Konfessionen und Religionen an der Bevölkerung, 1860–1910"
 subtitle: Plot and Data Preview
-date-modified: 2026-05-27
+date-modified: 2026-12-20
 volume: "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 (Stadt.Geschichte.Basel 6)."
 vol_short: "Stadt.Geschichte.Basel 6"
 plotid: "abb92492"
@@ -14,6 +14,16 @@ code-links:
   - href: 'https://github.com/Stadt-Geschichte-Basel/sgb-figures/tree/main/src/92492'
     text: abb92492 Source Code
     icon: github
+  - href: 'https://doi.org/10.5281/zenodo.24754082'
+    text: Repository on Zenodo
+    icon: archive
+  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'
+    text: Software Heritage Archive
+    icon: archive
+other-links:
+  - href: 'https://ark.dasch.swiss/ark:/72163/1/0856/r2Gy7nM9RgK8fkBw71fjWwj'
+    text: abb92492 DaSCH Resource
+    icon: archive
 ---
 
 ```{r setup, include=FALSE}
@@ -163,6 +173,7 @@ df <- data.frame(
     "Coverage",
     "is Part of",
     "Dataset",
+    "Persistent ID (Dataset)",
     "Source (Dataset)",
     "Metadata (Dataset)",
     "Citation (Dataset)",
@@ -171,7 +182,7 @@ df <- data.frame(
     "Modified"
   ),
   Value = c(
-    "abb92492 ([Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb92492.html))",
+    "abb92492 (see [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856/r2Gy7nM9RgK8fkBw71fjWwj) and [Research Data Platform](https://forschung.stadtgeschichtebasel.ch/items/abb92492.html))",
     "Anteil der Konfessionen und Religionen an der Bevölkerung, 1860–1910",
     "Der Anteil der Protestantinnen und Protestanten an der Bevölkerung verringerte sich von 75 Prozent 1860 auf 63,4 Prozent 1910. Im gleichen Zeitraum stieg der Anteil der Katholikinnen und Katholiken von einem Viertel auf einen Drittel und die jüdische Bevölkerung vergrösserte sich beinahe um den Faktor fünf.",
     "[Stadt.Geschichte.Basel](https://www.wikidata.org/wiki/Q122442230)",
@@ -181,12 +192,13 @@ df <- data.frame(
     "19. Jahrhundert",
     "Kury, Patrick (Hg.): Die beschleunigte Stadt. 1856–1914. Basel 2024 ([Stadt.Geschichte.Basel 6](https://doi.org/10.21255/sgb-06-810743)).",
     "[data/clean/Band6/92492/92492_3_Data.csv](../../data/clean/Band6/92492/92492_3_Data.csv)",
+    "[https://ark.dasch.swiss/ark:/72163/1/0856/tEPxtQtERLuXzMOtb_soVAW](https://ark.dasch.swiss/ark:/72163/1/0856/tEPxtQtERLuXzMOtb_soVAW)",
     "Mitteilungen des Statistischen Amtes Basel-Stadt, Nr. 28, Basel 1924. Bearbeitung: Nico Görlich / Moritz Twente",
     "[data/clean/Band6/92492/92492_3_Data.csv-metadata.json](../../data/clean/Band6/92492/92492_3_Data.csv-metadata.json)",
-    "Stadt.Geschichte.Basel: Anteil der Konfessionen und Religionen an der Bevölkerung, 1860–1910. Forschungsdatenplattform Stadt.Geschichte.Basel, <https://forschung.stadtgeschichtebasel.ch/items/abb92492.html#m92492_3>, letzte Aktualisierung: 27.05.2026.",
+    "Stadt.Geschichte.Basel: Anteil der Konfessionen und Religionen an der Bevölkerung, 1860–1910. Forschungsdatenplattform Stadt.Geschichte.Basel, archiviert beim DaSCH: <https://ark.dasch.swiss/ark:/72163/1/0856/tEPxtQtERLuXzMOtb_soVAW>, letzte Aktualisierung: 20.12.2026.",
     "Public Domain Mark",
     "[https://creativecommons.org/public-domain/pdm/](https://creativecommons.org/public-domain/pdm/)",
-    "2026-05-27 17:24:04"
+    "2026-12-20 19:46:39"
   ),
   stringsAsFactors = FALSE
 )
