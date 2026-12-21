@@ -19,7 +19,6 @@
 	},
 	"devDependencies": {
 		"commitizen": "^6.1.0",
-		"cz": "^1.8.2",
 		"cz-conventional-changelog": "^3.0.1",
 		"git-cliff": "^2.13.1",
 		"husky": "^9.1.7",
