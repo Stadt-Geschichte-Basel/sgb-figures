@@ -6,7 +6,6 @@ This repository contains code and data for creating plots used in the [Stadt.Ges
 [![GitHub forks](https://img.shields.io/github/forks/Stadt-Geschichte-Basel/sgb-figures.svg)](https://github.com/Stadt-Geschichte-Basel/sgb-figures/network)
 [![GitHub stars](https://img.shields.io/github/stars/Stadt-Geschichte-Basel/sgb-figures.svg)](https://github.com/Stadt-Geschichte-Basel/sgb-figures/stargazers)
 [![Code license](https://img.shields.io/badge/Code-AGPL--3.0-orange)](LICENSE-AGPL.md)
-[![Plot license](https://img.shields.io/badge/Plots-CC_BY_4.0-green)](LICENSE-CCBY.md)
 [![DOI](https://zenodo.org/badge/949870855.svg)](https://doi.org/10.5281/zenodo.24754082)
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/sgb-figures/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures)
 
@@ -156,6 +155,6 @@ See also the list of [contributors](https://github.com/stadt-geschichte-basel/sg
 
 This codebase is released under the GNU Affero General Public License v3.0. See the [LICENSE-AGPL](LICENSE-AGPL.md) file for details. By using this code, you agree to make any modifications available under the same license.
 
-The output of the code in this repository is released under the Creative Commons Attribution 4.0 International (CC BY 4.0) License — see the [LICENSE-CCBY](LICENSE-CCBY.md) file for details. By using this data, you agree to give appropriate credit to the original author(s) and to indicate if any modifications have been made.
-
 The tabular data in this repository, specifically in `data/`, is released according to the individual licensing as stated in the respective metadata files.
+
+Note: These licenses do not include the generated plot files that are the output of the code in this repository. Refer to the metadata available on [forschung.stadtgeschichtebasel.ch](https://forschung.stadtgeschichtebasel.ch) and/or at [DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856) for individual licensing information. If you want to work with the generated plots and data in your own research but do not have to adapt the codebase of this repository, we recommend using the [production-ready data archived at DaSCH](https://ark.dasch.swiss/ark:/72163/1/0856) including full metadata directly.
