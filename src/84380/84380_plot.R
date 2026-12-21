@@ -71,7 +71,6 @@ write_info_page(
   volume = 8,
   csv_suffix = 3,
   ark_parent_suffix = "E2WB=p=OQ6GbsGxmv1HYUAn"
-
 )
 
 # Export ---------------------

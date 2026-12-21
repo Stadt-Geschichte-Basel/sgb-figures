@@ -51,13 +51,13 @@ write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix =
     # --- Extract Metadata from File ----
     # Read the JSON file and extract the schema information.
     meta <- fromJSON(metadata_file)
-    
+
     ## --- Create Markdown Link for Path to Dataset ---
-    
+
     # Generate a relative path for the dataset to use in the .qmd file, incl. ARK.
     data_rel_path <- fs::path_rel(dataset_file, start = here("docs", "plots"))
     data_link <- glue("[{fs::path_rel(dataset_file, start = here())}](", data_rel_path, ")")
-    
+
     ark_link <- glue("[{meta$ark}]({meta$ark})")
 
     # Extract specific metadata fields and create formatted links where applicable.
@@ -348,7 +348,7 @@ write_info_page <- function(plot_obj, plot_id, volume, csv_suffix, plot_suffix =
     "    icon: github",
     "  - href: 'https://doi.org/10.5281/zenodo.24754082'",
     "    text: Repository on Zenodo",
-        "    icon: archive",
+    "    icon: archive",
     "  - href: 'https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-figures'",
     "    text: Software Heritage Archive",
     "    icon: archive",

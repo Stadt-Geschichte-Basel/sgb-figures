@@ -77,7 +77,6 @@ plot24528 <- ggplot(data = data24528, aes(x = Jahr)) +
     size = 0.18,
     alpha = 0.8
   ) +
-  
   scale_x_continuous(
     limits = c(min(data24528$Jahr), max(data24528$Jahr)),
     breaks = seq(1444, 2008, by = 50),

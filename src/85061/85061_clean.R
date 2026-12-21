@@ -63,5 +63,4 @@ meta85061 <- annotate(
   rights = "Public Domain Mark",
   relation = c("m85061_1", "m85061_2"),
   ark_media_suffix = "iAh05LqPS3Snedv=ZLSG3Q5"
-
 )

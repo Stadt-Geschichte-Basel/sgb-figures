@@ -6,7 +6,6 @@ annotate <- function(data, media_id, csv_suffix, vol, title, column_description,
                      column_datatype, object_description, creator, contributor,
                      date, coverage, source, relation, rights, ark_media_suffix,
                      lang = "de") {
-  
   # Derive folder ID ----
   folder_id <- sub("^(\\d{5}).*$", "\\1", media_id)
   suffix_part <- if (!is.null(csv_suffix)) paste0("_", csv_suffix) else ""
@@ -19,10 +18,12 @@ annotate <- function(data, media_id, csv_suffix, vol, title, column_description,
 
   # Build Identifier ----
   identifier <- paste0("m", media_id, "_", csv_suffix)
-  
+
   # Build ARK concept URL ----
-  ark_concept_url <- paste0("https://ark.dasch.swiss/ark:/72163/1/0856/",
-                            ark_media_suffix)
+  ark_concept_url <- paste0(
+    "https://ark.dasch.swiss/ark:/72163/1/0856/",
+    ark_media_suffix
+  )
 
   # Set abb and vol for is_part_of ----
   is_part_of <- list(

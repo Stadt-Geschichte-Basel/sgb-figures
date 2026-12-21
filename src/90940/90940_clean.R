@@ -75,5 +75,4 @@ meta90940 <- annotate(
   rights = "Public Domain Mark",
   relation = c("m90940_1", "m90940_2"),
   ark_media_suffix = "Yu8RIJEIRPKF9KOkDg=O_g2"
-
 )
